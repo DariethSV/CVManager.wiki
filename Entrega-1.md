@@ -15,14 +15,14 @@ Realicen un diagrama de flujo, user journey, diagrama de casos de uso (UML) o si
 
 # 3. Visión de producto, User Story Mapping y backlog de producto     
 ## 3.1 Visión de producto y User Story Mapping    
-## * Visión de producto    
+* Visión de producto    
 ![VisionProduct](https://github.com/user-attachments/assets/6e07c203-2f03-46ae-996a-19722631ad70)    
-## * Goal definition    
+* Goal definition    
 ![GoalDefinition](https://github.com/user-attachments/assets/f1f88c70-ad1d-4e72-9730-3889f2e82b9e)    
-## * User story Mapping    
-## * Backlog de producto    
+* User story Mapping    
+* Backlog de producto    
 Diligencien en la plataforma Azure Devops o GitHub el backlog del producto. En esta sección adjunten una captura de pantalla del tablero trabajado, y también incluyan el enlace para poder acceder a dicho tablero. Se deben registrar mínimo 20 historias de usuario. Las historias de usuario que representen requisitos no funcionales deben tener alguna etiqueta, color que las diferencie (por ejemplo, en el nombre anteponer algo como HU NF)].    
-## * Sprint Backlog    
+* Sprint Backlog    
 [Detalle las historias de usuario indicando sus condiciones de aceptación, el responsable dentro del equipo de desarrollo, las tareas puntuales que debe realizar para cumplir con cada historia de usuario. Adjunte una captura de pantalla del tablero trabajado, y también incluya el enlace para poder acceder a dicho tablero].    
 
 # 4. Sketches Iniciales    
