@@ -14,11 +14,17 @@ Realicen un diagrama de flujo, user journey, diagrama de casos de uso (UML) o si
 [Identifiquen por lo menos 3 aplicaciones que tengan funcionalidades similares a las que se tiene planeado implementar en el proyecto. Por cada aplicación identificada, indique URL de acceso, agregue pantallas de la aplicación y también una breve descripción del factor que diferencia a esta aplicación de la que se está construyendo].    
 
 -	Zety: este aplicativo web ayuda a crear el currículum en línea de una manera muy eficiente.
+[Link: Zety](https://zety.es/lp/b7g8n0mjus/plantilla-curriculum?utm_source=google&utm_medium=sem&utm_campaign=20968501623&utm_term=creador%20de%20cv%20gratis&network=g&device=c&adposition=&adgroupid=161765730161&placement=&utm_source=google&utm_medium=sem&utm_campaign=20968501623&utm_term=creador%20de%20cv%20gratis&network=g&device=c&adposition=&adgroupid=161765730161&placement=&gad_source=1&gclid=CjwKCAjw8fu1BhBsEiwAwDrsjAYD8NpZzqNlHe5MspHaSSB09ciHHFBSCbJqWn73W2-bneHMMuw4VxoCiyIQAvD_BwE)
 
--	Autofill: Esta es una extensión de Chrome que ayuda a llenar de manera automática formularios en línea con la información que le suministremos con anterioridad.
+-	Lightning Autofill: Esta es una extensión de Chrome que ayuda a llenar de manera automática formularios en línea con la información que le suministremos con anterioridad.
+
+[Link Lightning Autofill](https://chromewebstore.google.com/detail/lightning-autofill/nlmmgnhgdeffjkdckmikfpnddkbbfkkk)
+
 
 -	CV – Lite: es una aplicación web la cual permite crear un CV en línea, de manera fácil, rápida e intuitiva, además ofrece diferentes plantillas para generar tu CV. Para facilitar y mejorar la experiencia durante la creación del CV, el aplicativo tiene un generador de frases automático que ayudará a complementar y/o a ir llenando el CV con un lenguaje más profesional. Este aplicativo también nos ofrece la facilidad de guardar el CV creado en diferentes tipos de archivo. 
 A diferencia de nuestro...
+
+[Link CV-Lite](https://cv-lite.com/es?utm_source=google&gad_source=1&gclid=CjwKCAjw8fu1BhBsEiwAwDrsjARVam6sNHfxBmZfQmkHtob6RMNfcziZfjskCvaHlwplYSHz8DCTAxoC4_QQAvD_BwE)
 
 
 # 3. Visión de producto, User Story Mapping y backlog de producto     
