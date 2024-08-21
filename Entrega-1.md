@@ -33,7 +33,8 @@ A diferencia de nuestro...
 ![VisionProduct](https://github.com/user-attachments/assets/6e07c203-2f03-46ae-996a-19722631ad70)    
 * Goal definition    
 ![GoalDefinition](https://github.com/user-attachments/assets/f1f88c70-ad1d-4e72-9730-3889f2e82b9e)    
-* User story Mapping    
+* User story Mapping   
+![Mapa de historias de usuario](https://github.com/user-attachments/assets/d6b5bf22-9af6-4237-8b63-a880253f8f63)
 * Backlog de producto    
 Diligencien en la plataforma Azure Devops o GitHub el backlog del producto. En esta sección adjunten una captura de pantalla del tablero trabajado, y también incluyan el enlace para poder acceder a dicho tablero. Se deben registrar mínimo 20 historias de usuario. Las historias de usuario que representen requisitos no funcionales deben tener alguna etiqueta, color que las diferencie (por ejemplo, en el nombre anteponer algo como HU NF)].    
 * Sprint Backlog    
