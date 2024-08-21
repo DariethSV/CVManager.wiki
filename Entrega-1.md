@@ -36,10 +36,9 @@ A diferencia de nuestro...
 * User story Mapping   
 ![Mapa de historias de usuario](https://github.com/user-attachments/assets/d6b5bf22-9af6-4237-8b63-a880253f8f63)
 * Backlog de producto    
-Diligencien en la plataforma Azure Devops o GitHub el backlog del producto. En esta sección adjunten una captura de pantalla del tablero trabajado, y también incluyan el enlace para poder acceder a dicho tablero. Se deben registrar mínimo 20 historias de usuario. Las historias de usuario que representen requisitos no funcionales deben tener alguna etiqueta, color que las diferencie (por ejemplo, en el nombre anteponer algo como HU NF)].    
+![Backlog](https://github.com/user-attachments/assets/0898d2ba-eabd-40e1-9132-e91e3423315a)
 * Sprint Backlog    
-[Detalle las historias de usuario indicando sus condiciones de aceptación, el responsable dentro del equipo de desarrollo, las tareas puntuales que debe realizar para cumplir con cada historia de usuario. Adjunte una captura de pantalla del tablero trabajado, y también incluya el enlace para poder acceder a dicho tablero].    
-
+Dentro de cada requisito funcional o no funcional, en su descripción están las tareas específicas para su realización    
 # 4. Sketches Iniciales    
 [Comiencen con el diseño de pantallas para atender el flujo del proceso indicado en secciones anteriores. Por cada actividad identificada en el diagrama de procesos, presenten la pantalla que apoyaría esta actividad. Por ejemplo: si el usuario debe registrarse la primera vez que ingresa al sistema, presente la pantalla de registro. Si luego el usuario debe reportar el ingreso, entonces muestre la pantalla para reportar el ingreso. Es posible usar herramientas para diseño de prototipos o mockups o sketches a mano alzada, puede usar herramientas como balsamiq].    
 
