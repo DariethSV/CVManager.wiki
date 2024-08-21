@@ -38,7 +38,7 @@ A diferencia de nuestro...
 * Backlog de producto    
 ![Backlog](https://github.com/user-attachments/assets/0898d2ba-eabd-40e1-9132-e91e3423315a)
 * Sprint Backlog    
-Dentro de cada requisito funcional o no funcional, en su descripción están las tareas específicas para su realización    
+Dentro de cada requisito funcional o no funcional que está en proceso, en su descripción están las tareas específicas para su realización y el criterio de aceptación  
 # 4. Sketches Iniciales    
 [Comiencen con el diseño de pantallas para atender el flujo del proceso indicado en secciones anteriores. Por cada actividad identificada en el diagrama de procesos, presenten la pantalla que apoyaría esta actividad. Por ejemplo: si el usuario debe registrarse la primera vez que ingresa al sistema, presente la pantalla de registro. Si luego el usuario debe reportar el ingreso, entonces muestre la pantalla para reportar el ingreso. Es posible usar herramientas para diseño de prototipos o mockups o sketches a mano alzada, puede usar herramientas como balsamiq].    
 
