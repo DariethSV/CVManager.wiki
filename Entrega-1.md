@@ -40,7 +40,7 @@ A diferencia de nuestro...
 * Sprint Backlog    
 Dentro de cada requisito funcional o no funcional que está en proceso, en su descripción están las tareas específicas para su realización y el criterio de aceptación  
 # 4. Sketches Iniciales    
-##Flujo 1: El usuario ya se encuentra registrado
+## Flujo 1: El usuario ya se encuentra registrado
   
 ![Abrir_extensión](https://github.com/user-attachments/assets/b833f2d4-699a-4c75-939e-8d0bd63e828f)    
 
@@ -52,7 +52,7 @@ Dentro de cada requisito funcional o no funcional que está en proceso, en su de
 
 ![Editar_crear_hoja_de_vida](https://github.com/user-attachments/assets/08f16e51-3194-43a2-883b-13bfc8013f4c)
 
-##Flujo 2: Registro y creación de hoja de vida
+## Flujo 2: Registro y creación de hoja de vida
 
 ![click_en_registrarse](https://github.com/user-attachments/assets/97896d0c-6d74-4ff1-8012-f8a11c92e8fa)    
 
@@ -62,7 +62,7 @@ Dentro de cada requisito funcional o no funcional que está en proceso, en su de
 
 ![Editar_crear_hoja_de_vida](https://github.com/user-attachments/assets/18d3c014-3fa5-4f25-9f81-43b774fa676d)    
 
-##Flujo 3: Detección de formularios para su autocompletado:    
+## Flujo 3: Detección de formularios para su autocompletado:    
 
 ![Autocompletado](https://github.com/user-attachments/assets/0bd5ba3b-4458-41a1-be59-b122d4c68939)    
 
