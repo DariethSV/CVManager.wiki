@@ -40,7 +40,31 @@ A diferencia de nuestro...
 * Sprint Backlog    
 Dentro de cada requisito funcional o no funcional que está en proceso, en su descripción están las tareas específicas para su realización y el criterio de aceptación  
 # 4. Sketches Iniciales    
-[Comiencen con el diseño de pantallas para atender el flujo del proceso indicado en secciones anteriores. Por cada actividad identificada en el diagrama de procesos, presenten la pantalla que apoyaría esta actividad. Por ejemplo: si el usuario debe registrarse la primera vez que ingresa al sistema, presente la pantalla de registro. Si luego el usuario debe reportar el ingreso, entonces muestre la pantalla para reportar el ingreso. Es posible usar herramientas para diseño de prototipos o mockups o sketches a mano alzada, puede usar herramientas como balsamiq].    
+##Flujo 1: El usuario ya se encuentra registrado
+  
+![Abrir_extensión](https://github.com/user-attachments/assets/b833f2d4-699a-4c75-939e-8d0bd63e828f)    
+
+![click_iniciar_sesion](https://github.com/user-attachments/assets/f32812ce-95db-477d-8827-badd480d12fb)    
+
+![iniciar_sesion](https://github.com/user-attachments/assets/352fb546-5e99-4681-9ea3-d2eca478166d)    
+
+![hoja_de_vida_visualizacion](https://github.com/user-attachments/assets/c8d17d95-3ca0-44d2-b782-08580c6bc3d3)    
+
+![Editar_crear_hoja_de_vida](https://github.com/user-attachments/assets/08f16e51-3194-43a2-883b-13bfc8013f4c)
+
+##Flujo 2: Registro y creación de hoja de vida
+
+![click_en_registrarse](https://github.com/user-attachments/assets/97896d0c-6d74-4ff1-8012-f8a11c92e8fa)    
+
+![registro](https://github.com/user-attachments/assets/e798b17f-31f2-402a-98e0-ee757e759b3d)
+
+![Crear_o_subir_hoja_de_vida](https://github.com/user-attachments/assets/40b997ed-7f14-4aff-ae43-d881b4336015)    
+
+![Editar_crear_hoja_de_vida](https://github.com/user-attachments/assets/18d3c014-3fa5-4f25-9f81-43b774fa676d)    
+
+##Flujo 3: Detección de formularios para su autocompletado:    
+
+![Autocompletado](https://github.com/user-attachments/assets/0bd5ba3b-4458-41a1-be59-b122d4c68939)    
 
 # 5. Diagrama de alto nivel    
 [Indique qué partes tendrá su aplicación teniendo en cuenta componentes como: Cliente, Logica y Persistencia; incluya también elementos como seguridad y comunicaciones con otros sistemas como por ejemplo dispositivos de hardware] Ver Ejemplos.	    
