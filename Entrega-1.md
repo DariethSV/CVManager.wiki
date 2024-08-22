@@ -34,7 +34,8 @@ A diferencia de nuestro...
 * Goal definition    
 ![GoalDefinition](https://github.com/user-attachments/assets/f1f88c70-ad1d-4e72-9730-3889f2e82b9e)    
 * User story Mapping   
-![Mapa de historias de usuario](https://github.com/user-attachments/assets/d6b5bf22-9af6-4237-8b63-a880253f8f63)
+![User Story Mapping](https://github.com/user-attachments/assets/f01dbbe7-6cfb-4b85-97ff-e72e80328706)
+
 * Backlog de producto    
 ![Backlog](https://github.com/user-attachments/assets/0898d2ba-eabd-40e1-9132-e91e3423315a)
 * Sprint Backlog    
