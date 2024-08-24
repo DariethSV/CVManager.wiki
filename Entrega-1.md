@@ -10,8 +10,7 @@
 
 ## 1.4. Descripción del proceso de interacción    
 Realicen un diagrama de flujo, user journey, diagrama de casos de uso (UML) o similar para detallar las interacciones que realiza cada tipo de usuario con el sistema que se construirá    
-## 2. Exploración de antecedentes y aplicaciones similares    
-[Identifiquen por lo menos 3 aplicaciones que tengan funcionalidades similares a las que se tiene planeado implementar en el proyecto. Por cada aplicación identificada, indique URL de acceso, agregue pantallas de la aplicación y también una breve descripción del factor que diferencia a esta aplicación de la que se está construyendo].    
+## 2. Exploración de antecedentes y aplicaciones similares     
 
 -	Zety: este aplicativo web ayuda a crear el currículum en línea de una manera muy eficiente.
 [Link: Zety](https://zety.es/lp/b7g8n0mjus/plantilla-curriculum?utm_source=google&utm_medium=sem&utm_campaign=20968501623&utm_term=creador%20de%20cv%20gratis&network=g&device=c&adposition=&adgroupid=161765730161&placement=&utm_source=google&utm_medium=sem&utm_campaign=20968501623&utm_term=creador%20de%20cv%20gratis&network=g&device=c&adposition=&adgroupid=161765730161&placement=&gad_source=1&gclid=CjwKCAjw8fu1BhBsEiwAwDrsjAYD8NpZzqNlHe5MspHaSSB09ciHHFBSCbJqWn73W2-bneHMMuw4VxoCiyIQAvD_BwE)
