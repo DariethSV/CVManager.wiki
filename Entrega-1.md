@@ -82,7 +82,7 @@ Dentro de cada requisito funcional o no funcional que está en proceso, en su de
 
 ![Autocompletado](https://github.com/user-attachments/assets/0bd5ba3b-4458-41a1-be59-b122d4c68939)    
 
-# 5. Diagrama de alto nivel    
+# 5. Diseño de alto nivel    
    
 ![Diagrama de alto nivel](https://github.com/user-attachments/assets/ae6107d6-f923-4d03-b87a-d67eea59e1ef)
 
