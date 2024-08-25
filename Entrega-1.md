@@ -11,12 +11,12 @@ Nuestra solución consiste en crear una extensión de navegador para personas qu
 La extensión también contará con la capacidad de modificar o crear una hoja de vida, siguiendo un formato estándar, y auto-completar los campos disponibles con la información relevante. Esto incluirá el uso de una cantidad óptima de palabras y sinónimos que la aplicación pueda reconocer, así como la opción de modificar la información según sea necesario. De esta manera, se resolverá la problemática de la repetición de datos y se facilitará el proceso para los candidatos, haciéndolo más eficiente y efectivo.     
 
 ## 1.2. Personas y roles del proyecto    
-         Persona	                          Contacto	                     Roles SCRUM
-Darieth Sánchez Velásquez------------------>dfsanchezv@eafit.edu.co---------------->Scrum master
+         Persona	                          Contacto	                       Roles SCRUM
+Darieth Sánchez Velásquez------------------> dfsanchezv@eafit.edu.co ---------------->   Scrum master
 
-Salomé Serna Restrepo---------------------->ssernar2@eafit.edu.co------------------>Product owner
+Salomé Serna Restrepo----------------------> ssernar2@eafit.edu.co --------------------> Product owner
 
-Santiago Sabogal Lozano-------------------->ssabogall@eafit.edu.co----------------->Developer    
+Santiago Sabogal Lozano--------------------> ssabogall@eafit.edu.co -------------------> Developer    
 
 ## 1.3. Público objetivo y contexto    
 <img width="695" alt="Diagrama_de_contexto" src="https://github.com/user-attachments/assets/c37569d2-370b-4730-ae13-9a320aa35403">
