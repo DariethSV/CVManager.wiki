@@ -12,11 +12,11 @@ La extensión también contará con la capacidad de modificar o crear una hoja d
 
 ## 1.2. Personas y roles del proyecto    
          Persona	                          Contacto	                     Roles SCRUM
-Darieth Sánchez Velásquez	            dfsanchezv@eafit.edu.co                 Scrum master
+Darieth Sánchez Velásquez------------------>dfsanchezv@eafit.edu.co---------------->Scrum master
 
-Salomé Serna Restrepo	                    ssernar2@eafit.edu.co                   Product owner
+Salomé Serna Restrepo---------------------->ssernar2@eafit.edu.co------------------>Product owner
 
-Santiago Sabogal            	            ssabogall@eafit.edu.co	            Developer    
+Santiago Sabogal Lozano-------------------->ssabogall@eafit.edu.co----------------->Developer    
 
 ## 1.3. Público objetivo y contexto    
 <img width="695" alt="Diagrama_de_contexto" src="https://github.com/user-attachments/assets/c37569d2-370b-4730-ae13-9a320aa35403">
