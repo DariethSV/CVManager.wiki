@@ -11,10 +11,10 @@ Nuestra solución consiste en crear una extensión de navegador para personas qu
 La extensión también contará con la capacidad de modificar o crear una hoja de vida, siguiendo un formato estándar, y auto-completar los campos disponibles con la información relevante. Esto incluirá el uso de una cantidad óptima de palabras y sinónimos que la aplicación pueda reconocer, así como la opción de modificar la información según sea necesario. De esta manera, se resolverá la problemática de la repetición de datos y se facilitará el proceso para los candidatos, haciéndolo más eficiente y efectivo.     
 
 ## 1.2. Personas y roles del proyecto    
-        Persona	                     Contacto	                  Roles SCRUM
-Darieth Sánchez Velásquez	dfsanchezv@eafit.edu.co          Scrum master
-Salomé Serna Restrepo	        ssernar2@eafit.edu.co            Product owner
-Santiago Sabogal            	ssabogall@eafit.edu.co	         Developer    
+         Persona	                     Contacto	                     Roles SCRUM
+Darieth Sánchez Velásquez	       dfsanchezv@eafit.edu.co              Scrum master
+Salomé Serna Restrepo	               ssernar2@eafit.edu.co                Product owner
+Santiago Sabogal            	       ssabogall@eafit.edu.co	            Developer    
 
 ## 1.3. Público objetivo y contexto    
 <img width="695" alt="Diagrama_de_contexto" src="https://github.com/user-attachments/assets/c37569d2-370b-4730-ae13-9a320aa35403">
@@ -84,4 +84,6 @@ Dentro de cada requisito funcional o no funcional que está en proceso, en su de
 [Indique qué partes tendrá su aplicación teniendo en cuenta componentes como: Cliente, Logica y Persistencia; incluya también elementos como seguridad y comunicaciones con otros sistemas como por ejemplo dispositivos de hardware] Ver Ejemplos.	    
 
 # 6. Matriz de solución     
-[Coloque cada componente en una columna y en cada columna detalle las tecnologías que va a usar, utilice incluso nombres y si es del caso versiones de esas tecnologías]     
+<img width="338" alt="Matriz_de_solución" src="https://github.com/user-attachments/assets/05ec73c5-efb0-4964-a1ac-db8c0326c933">
+
+
