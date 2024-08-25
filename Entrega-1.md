@@ -1,16 +1,30 @@
 # 1. Generalidades del proyecto      
 ## 1.1. Descripción del problema y su solución   
-[Hagan una breve Haga clic aquí para escribir texto. Descripción del problema que intentan resolver, acorde a los retos planteados durante las clases. Agregue el Tablero de visión del producto].    
+## Problema: 
+Buscar empleo en múltiples plataformas puede ser un proceso tedioso y repetitivo para los candidatos. Cada plataforma de empleo tiene sus propios formularios y requisitos para la creación de perfiles y la postulación a vacantes, lo que obliga a los usuarios a ingresar la misma información repetidamente. Este proceso no solo consume tiempo, sino que también puede llevar a errores e inconsistencias en los perfiles de los usuarios. Además, muchos candidatos no tienen el tiempo o la paciencia para completar perfiles detallados en todas las plataformas, lo que puede resultar en perfiles incompletos y menos efectivos en atraer la atención de los reclutadores. Este problema limita las oportunidades de los candidatos y reduce la eficiencia de su búsqueda de empleo.
+
+## Solución:
+Proponemos el desarrollo de una extensión de navegador que permita a los usuarios cargar su hoja de vida una sola vez y utilizarla para rellenar automáticamente los perfiles en diversas plataformas de empleo, como Magneto, LinkedIn, Computrabajo, entre otras.
+
+Nuestra solución consiste en crear una extensión de navegador para personas que necesitan completar formularios de registro en diversas páginas web durante su búsqueda de empleo. Esta extensión permitirá a los usuarios llevar su hoja de vida de manera portátil, facilitando su uso en un gran número de empresas y plataformas especializadas en ofertas laborales.
+
+La extensión también contará con la capacidad de modificar o crear una hoja de vida, siguiendo un formato estándar, y auto-completar los campos disponibles con la información relevante. Esto incluirá el uso de una cantidad óptima de palabras y sinónimos que la aplicación pueda reconocer, así como la opción de modificar la información según sea necesario. De esta manera, se resolverá la problemática de la repetición de datos y se facilitará el proceso para los candidatos, haciéndolo más eficiente y efectivo.     
 
 ## 1.2. Personas y roles del proyecto    
-[Listen los integrantes del equipo, junto con el rol que ellos juegan en el proyecto. Recuerden que el rol de Scrum Master debe ocuparse de labores de gestión, pero también debe realizar actividades de corte técnico (como el resto del equipo)].    
+        Persona	                     Contacto	                  Roles SCRUM
+Darieth Sánchez Velásquez	dfsanchezv@eafit.edu.co          Scrum master
+Salomé Serna Restrepo	        ssernar2@eafit.edu.co            Product owner
+Santiago Sabogal            	ssabogall@eafit.edu.co	         Developer    
 
 ## 1.3. Público objetivo y contexto    
-[Realicen un diagrama de contexto incluyendo todas las personas que van a interactuar con el sistema; enuncien también los sistemas (hardware o software) con los que requiere interacción el sistema que se está construyendo. Para cada persona o sistema agregue una corta descripción de lo que harían en el sistema, por ejemplo, si fuera un sistema académico el área de admisiones se encargaría de configurar las entrevistas de admisión o fechas máxima de ingreso de calificaciones].    
+<img width="695" alt="Diagrama_de_contexto" src="https://github.com/user-attachments/assets/c37569d2-370b-4730-ae13-9a320aa35403">
+ima de ingreso de calificaciones].    
 
 ## 1.4. Descripción del proceso de interacción    
-Realicen un diagrama de flujo, user journey, diagrama de casos de uso (UML) o similar para detallar las interacciones que realiza cada tipo de usuario con el sistema que se construirá    
-## 2. Exploración de antecedentes y aplicaciones similares     
+<img width="476" alt="Diagrama_de_flujo" src="https://github.com/user-attachments/assets/f6c5a939-083c-4d07-b04a-64b1009f5ba6">
+    
+## 2. Exploración de antecedentes y aplicaciones similares    
+[Identifiquen por lo menos 3 aplicaciones que tengan funcionalidades similares a las que se tiene planeado implementar en el proyecto. Por cada aplicación identificada, indique URL de acceso, agregue pantallas de la aplicación y también una breve descripción del factor que diferencia a esta aplicación de la que se está construyendo].    
 
 -	Zety: este aplicativo web ayuda a crear el currículum en línea de una manera muy eficiente.
 [Link: Zety](https://zety.es/lp/b7g8n0mjus/plantilla-curriculum?utm_source=google&utm_medium=sem&utm_campaign=20968501623&utm_term=creador%20de%20cv%20gratis&network=g&device=c&adposition=&adgroupid=161765730161&placement=&utm_source=google&utm_medium=sem&utm_campaign=20968501623&utm_term=creador%20de%20cv%20gratis&network=g&device=c&adposition=&adgroupid=161765730161&placement=&gad_source=1&gclid=CjwKCAjw8fu1BhBsEiwAwDrsjAYD8NpZzqNlHe5MspHaSSB09ciHHFBSCbJqWn73W2-bneHMMuw4VxoCiyIQAvD_BwE)
