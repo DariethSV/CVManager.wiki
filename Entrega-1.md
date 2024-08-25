@@ -83,7 +83,9 @@ Dentro de cada requisito funcional o no funcional que está en proceso, en su de
 ![Autocompletado](https://github.com/user-attachments/assets/0bd5ba3b-4458-41a1-be59-b122d4c68939)    
 
 # 5. Diagrama de alto nivel    
-[Indique qué partes tendrá su aplicación teniendo en cuenta componentes como: Cliente, Logica y Persistencia; incluya también elementos como seguridad y comunicaciones con otros sistemas como por ejemplo dispositivos de hardware] Ver Ejemplos.	    
+   
+![Diagrama de alto nivel](https://github.com/user-attachments/assets/ae6107d6-f923-4d03-b87a-d67eea59e1ef)
+
 
 # 6. Matriz de solución     
 <img width="338" alt="Matriz_de_solución" src="https://github.com/user-attachments/assets/05ec73c5-efb0-4964-a1ac-db8c0326c933">
