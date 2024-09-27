@@ -12,7 +12,7 @@
 **¿Qué harás esta semana?:**    
 **¿Hubo algún obstáculo en el camino?:**    
 
-Weekly 2: 25-07-2024   
+# Weekly 2: 25-07-2024   
  
 ## Salomé Serna Restrepo
 **¿Qué harás esta semana?:**    
@@ -27,7 +27,7 @@ Weekly 2: 25-07-2024
 **¿Hubo algún obstáculo en el camino?:**    
 
 
-# Weekly 2: 04-09-2024    
+# Weekly 3: 04-09-2024    
 
 ## Salomé Serna Restrepo
 **¿Qué harás esta semana?:**    
@@ -41,7 +41,7 @@ Weekly 2: 25-07-2024
 **¿Qué harás esta semana?:**    
 **¿Hubo algún obstáculo en el camino?:**    
 
-# Weekly 3: 11-09-2024    
+# Weekly 4: 11-09-2024    
 
 ## Salomé Serna Restrepo
 **¿Qué harás esta semana?:**    
@@ -55,7 +55,7 @@ Weekly 2: 25-07-2024
 **¿Qué harás esta semana?:**    
 **¿Hubo algún obstáculo en el camino?:**    
 
-# Weekly 4: 18-09-2024    
+# Weekly 5: 18-09-2024    
 
 ## Salomé Serna Restrepo
 **¿Qué harás esta semana?:**    
@@ -69,7 +69,7 @@ Weekly 2: 25-07-2024
 **¿Qué harás esta semana?:**    
 **¿Hubo algún obstáculo en el camino?:**    
 
-# Weekly 5: 25-09-2024     
+# Weekly 6: 25-09-2024     
 
 ## Salomé Serna Restrepo
 **¿Qué harás esta semana?:**    
@@ -83,7 +83,7 @@ Weekly 2: 25-07-2024
 **¿Qué harás esta semana?:**    
 **¿Hubo algún obstáculo en el camino?:**    
 
-# Weekly 6: 02-10-2024    
+# Weekly 7: 02-10-2024    
 
 ## Salomé Serna Restrepo
 **¿Qué harás esta semana?:**    
@@ -97,7 +97,7 @@ Weekly 2: 25-07-2024
 **¿Qué harás esta semana?:**    
 **¿Hubo algún obstáculo en el camino?:**    
 
-# Weekly 7: 09-10-2024    
+# Weekly 8: 09-10-2024    
 
 ## Salomé Serna Restrepo
 **¿Qué harás esta semana?:**    
@@ -111,7 +111,7 @@ Weekly 2: 25-07-2024
 **¿Qué harás esta semana?:**    
 **¿Hubo algún obstáculo en el camino?:**    
 
-# Weekly 8: 16-10-2024    
+# Weekly 9: 16-10-2024    
 
 ## Salomé Serna Restrepo
 **¿Qué harás esta semana?:**    
@@ -125,7 +125,7 @@ Weekly 2: 25-07-2024
 **¿Qué harás esta semana?:**    
 **¿Hubo algún obstáculo en el camino?:**    
 
-# Weekly 9: 23-10-2024    
+# Weekly 10: 23-10-2024    
 
 ## Salomé Serna Restrepo
 **¿Qué harás esta semana?:**    
