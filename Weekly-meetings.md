@@ -2,7 +2,8 @@
    
 ## Salomé Serna Restrepo
 **¿Qué harás esta semana?:**    
-**¿Hubo algún obstáculo en el camino?:**    
+Esta semana me enfocaré en revisar y analizar que detalles del primer sprint y hacer una pequeña retrospectiva, además analizaré que requisitos tengo asignados para desarrollar en este sprint
+**¿Hubo algún obstáculo en el camino?:** Hasta el momento no veo ningún obstáculo.
 
 ## Darieth Farid Sánchez Velásquez
 **¿Qué harás esta semana?:**    
@@ -15,8 +16,10 @@
 # Weekly 2: 25-07-2024   
  
 ## Salomé Serna Restrepo
-**¿Qué harás esta semana?:**    
-**¿Hubo algún obstáculo en el camino?:**    
+**¿Qué harás esta semana?:** 
+Esta semana debo corregir un error de código que tengo en el requisito que desarrolle antes.
+**¿Hubo algún obstáculo en el camino?:** 
+Esta semana se me presento este breve obstáculo en el código pero con ayuda de mis compañeros estamos trabajando en solucionarlo.
 
 ## Darieth Farid Sánchez Velásquez
 **¿Qué harás esta semana?:**    
@@ -30,7 +33,7 @@
 # Weekly 3: 04-09-2024    
 
 ## Salomé Serna Restrepo
-**¿Qué harás esta semana?:**    
+**¿Qué harás esta semana?:** 
 **¿Hubo algún obstáculo en el camino?:**    
 
 ## Darieth Farid Sánchez Velásquez
