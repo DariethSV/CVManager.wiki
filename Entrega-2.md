@@ -33,6 +33,9 @@ Toda la planificación se encuentra en el backlog y las weeklys reportadas hasta
 
 ## 5.2. Vista lógica - Diagrama de clases de diseño
 
+![Class_diagram](https://github.com/user-attachments/assets/5d9057cf-7c85-47cf-8153-68facbe09ebb)
+
+
 ## 5.3. Vista lógica - Diagrama entidad - relación
 
 <img width="499" alt="{C1E69A6D-2415-41C9-AF0F-A2CB23AD8FB8}" src="https://github.com/user-attachments/assets/377710a2-4adb-4031-804e-666fa34348a3">
