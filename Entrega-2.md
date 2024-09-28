@@ -22,7 +22,7 @@ El propósito de este documento es tener un consenso entre los miembros del equi
 - Mejorar la comunicación y coordinación con otros equipos para gestionar de forma efectiva las dependencias que afectan al sprint.
 
 # 4. Planificación sprint actual
-
+Toda la planificación se encuentra en el backlog y las weeklys reportadas hasta la fecha de hoja en la sección "Weekly meetings"
 
 # 5. Aspectos estructurales y arquitectónicos de la solución 
 
