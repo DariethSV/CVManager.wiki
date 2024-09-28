@@ -34,7 +34,7 @@ El propósito de este documento es tener un consenso entre los miembros del equi
 
 ## 5.3. Vista lógica - Diagrama entidad - relación
 
-<img width="527" alt="{59A49F43-9BA5-40A0-B30A-8BB42EBA5177}" src="https://github.com/user-attachments/assets/afe59607-c099-4673-af1e-24c3945d4212">
+<img width="499" alt="{C1E69A6D-2415-41C9-AF0F-A2CB23AD8FB8}" src="https://github.com/user-attachments/assets/377710a2-4adb-4031-804e-666fa34348a3">
 
 
 ## 5.3. Vista física - Diagrama de despliegue
