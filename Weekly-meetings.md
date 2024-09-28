@@ -36,7 +36,9 @@
 
 ## Salomé Serna Restrepo
 **¿Qué hiciste la semana pasada?:** La semana pasada con ayuda de mi equipo logré corregir el error de código que me había surgido.
+
 **¿Qué harás esta semana?:**   Durante esta semana me enfocaré en seguir desarrollando la funcionalidad que me fue asignada.
+
 **¿Hubo algún obstáculo en el camino?:**   Esta semana no se me presentaron obstáculos.
 
 ## Santiago Sabogal Lozano
@@ -46,8 +48,11 @@
 # Weekly 4: 11-09-2024    
 
 ## Salomé Serna Restrepo
+
 **¿Qué hiciste la semana pasada?:** La semana pasada continué con el desarrollo de la funcionalidad asignada que en este caso fue hacer el formulario para la creación de la hoja de vida
+
 **¿Qué harás esta semana?:**   Durante esta semana empezaré a revisar la documentación que debemos realizar para la entrega y empezaré a realizar el diagrama de despliegue.
+
 **¿Hubo algún obstáculo en el camino?:**   Esta semana se me presentó un pequeño obstáculo debido a que el requisito funcional que 
 estaba desarrollando tenía algunos inconvenientes conectando con la base de datos.
 
@@ -63,7 +68,9 @@ estaba desarrollando tenía algunos inconvenientes conectando con la base de dat
 
 ## Salomé Serna Restrepo
 **¿Qué hiciste la semana pasada?:** La semana pasada empecé a realizar el diagrama de despliegue del proyecto y revisé que tenemos que ir teniendo listo para la entrega que se aproxima.
+
 **¿Qué harás esta semana?:**   Durante esta semana tengo que terminar de pulir algunos detalles del requisito funcional para que quede listo para la entrega.
+
 **¿Hubo algún obstáculo en el camino?:**   Esta semana no se me presentaron inconvenientes.
 
 ## Darieth Farid Sánchez Velásquez
@@ -77,8 +84,10 @@ estaba desarrollando tenía algunos inconvenientes conectando con la base de dat
 # Weekly 6: 25-09-2024     
 
 ## Salomé Serna Restrepo
-**¿Qué hiciste la semana pasada?:** La semana pasada termine el requisito funcional de manera que se adaptará de manera correcta al resto del proyecto
+**¿Qué hiciste la semana pasada?:** La semana pasada termine el requisito funcional de manera que se adaptará de manera correcta al resto del proyecto.
+
 **¿Qué harás esta semana?:**   Durante esta semana tengo que terminar los últimos detalles que nos están faltando de documentación para la entrega.
+
 **¿Hubo algún obstáculo en el camino?:**   Esta semana no se me presentaron inconvenientes.
 
 ## Darieth Farid Sánchez Velásquez
