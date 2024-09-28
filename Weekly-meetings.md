@@ -19,8 +19,10 @@
 # Weekly 2: 25-07-2024   
  
 ## Salomé Serna Restrepo
-**¿Qué hiciste la semana pasada?:** La semana pasada analicé los detalles a corregir del primer sprint, además analicé lo que se debe entregar para este sprint
+**¿Qué hiciste la semana pasada?:** La semana pasada analicé los detalles a corregir del primer sprint, además analicé lo que se debe entregar para este sprint.
+
 **¿Qué harás esta semana?:**   Esta semana debo corregir un error de código que tengo en el requisito que desarrolle antes.
+
 **¿Hubo algún obstáculo en el camino?:**   Esta semana se me presento este breve obstáculo en el código pero con ayuda de mis compañeros estamos trabajando en solucionarlo.
 
 ## Darieth Farid Sánchez Velásquez
