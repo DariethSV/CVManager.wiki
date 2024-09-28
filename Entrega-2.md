@@ -12,17 +12,30 @@ El propósito de este documento es tener un consenso entre los miembros del equi
 
 # 3. Evaluación sprint anterior
 
+- Refinar la estimación de tiempos de las tareas, ya que algunas historias de usuario resultaron más complejas de lo esperado.
+- Optimizar la asignación de tareas a cada miembro del equipo según sus fortalezas técnicas, para mejorar la eficiencia y velocidad de entrega.
+- Revisar y reducir el tamaño de las historias de usuario para que sean más manejables dentro de un sprint.
+- Incorporar más pruebas automatizadas en las áreas críticas del proyecto para reducir el tiempo de pruebas manuales.
+- Aumentar la frecuencia de revisiones de código entre los miembros del equipo para detectar problemas de calidad o errores desde una etapa temprana.
+- Optimizar las reuniones diarias de stand-up para enfocarse más en resolver bloqueos en lugar de simples reportes de estado.
+- Mejorar la comunicación y coordinación con otros equipos para gestionar de forma efectiva las dependencias que afectan al sprint.
 
 # 4. Planificación sprint actual
 
 
 # 5. Aspectos estructurales y arquitectónicos de la solución 
 
-## 5.1. Estilos arquitectónicos usados
+## 5.1. Estilos arquitectónicos usados:
+
+<img width="376" alt="{44ED8EDA-D3CB-45F5-8E45-E185165B6523}" src="https://github.com/user-attachments/assets/40d4fa64-5361-4a00-968e-512992b96f61">
+
 
 ## 5.2. Vista lógica - Diagrama de clases de diseño
 
 ## 5.3. Vista lógica - Diagrama entidad - relación
+
+<img width="527" alt="{59A49F43-9BA5-40A0-B30A-8BB42EBA5177}" src="https://github.com/user-attachments/assets/afe59607-c099-4673-af1e-24c3945d4212">
+
 
 ## 5.3. Vista física - Diagrama de despliegue
 
