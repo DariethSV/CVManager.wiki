@@ -43,20 +43,31 @@ El propósito de este documento es tener un consenso entre los miembros del equi
 ![Deployment_diagram (1)](https://github.com/user-attachments/assets/549c9c60-85e3-436a-9403-9fc777160ee7)
 
 
-# 5. Avances en cuanto a funcionalidad y demostración    
-![Inicio y registro de usuarios](https://github.com/user-attachments/assets/296b96be-2c9e-42d6-9ed1-a7ec96aac83b)
+# 5. Avances en cuanto a funcionalidad y demostración   
+## Vista principal (Home)     
+![Inicio y registro de usuarios](https://github.com/user-attachments/assets/296b96be-2c9e-42d6-9ed1-a7ec96aac83b)    
+## Registro de usuario    
+
 ![registro de usuario](https://github.com/user-attachments/assets/82292f61-f9be-41db-a179-1c3b2cc6e2d6)
+## Inicio de sesión    
 ![inicio de sesión](https://github.com/user-attachments/assets/7ba8a000-6a4d-4012-a59d-a1a63bd34d9d)
+## Vista del usuario loggeado    
 ![Usuario loggeado](https://github.com/user-attachments/assets/3c59e633-82bd-452c-ad9a-833df87e80dd)
+## Funcionalidad de cargar hoja de vida     
 ![subir hoja  de vida](https://github.com/user-attachments/assets/f9273ab9-e50b-44ef-b6fd-efafc17a89f7)
 ![Subir hoja de vida exitosamente](https://github.com/user-attachments/assets/961085c1-792b-4377-b16e-76e9623383cd)
+## Funcionalidad de crear una hoja de vida    
 ![crear hoja de vida](https://github.com/user-attachments/assets/011be887-6c02-4fbe-91a5-b3909a8de0a1)
+## Funcionalidad de detección de formularios    
 ![detección de formularios](https://github.com/user-attachments/assets/d41dd3ae-af4e-40f9-b269-7c72312e37a0)
 ![Formulario autocompletado](https://github.com/user-attachments/assets/8c605a82-ed6c-4cc1-a783-b42201d20b49)
 ![formulario](https://github.com/user-attachments/assets/ddb0e50c-b6aa-4ac6-9024-2eaf9498111a)
-### Vista de información guardada en django
+## Vista de información guardada en django    
+### Documento previamente cargado    
 ![Documento guardado](https://github.com/user-attachments/assets/788e69c8-a3b6-41ec-a880-d78518a0a88e)
+### Usuario que había sido registrado    
 ![usuario guardado](https://github.com/user-attachments/assets/2febba52-1f23-4885-84dc-c04d34b0e0dc)
+### Hoja de vida creada    
 ![hoja de vida db](https://github.com/user-attachments/assets/a195cf0d-6f93-4eef-8833-bee534e65489)
 
 
