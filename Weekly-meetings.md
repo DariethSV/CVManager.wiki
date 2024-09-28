@@ -13,8 +13,11 @@
 **¿Hubo algún obstáculo en el camino?:**    
 
 ## Santiago Sabogal Lozano
-**¿Qué harás esta semana?:**    
-**¿Hubo algún obstáculo en el camino?:**    
+**¿Qué hiciste la semana pasada?:**   la semana pasada terminé la documentación que se me había asignado de la entrega del primer sprint.
+
+**¿Qué harás esta semana?:**    esta semana tengo que revisar los requisitos a desarrollar durante este sprint para empezar a desarrollar uno de estos.
+
+**¿Hubo algún obstáculo en el camino?:**    esta semana no hubo obstáculos en el camino.
 
 # Weekly 2: 25-07-2024   
  
@@ -26,12 +29,16 @@
 **¿Hubo algún obstáculo en el camino?:**   Esta semana se me presento este breve obstáculo en el código pero con ayuda de mis compañeros estamos trabajando en solucionarlo.
 
 ## Darieth Farid Sánchez Velásquez
+**¿Qué hiciste la semana pasada?:** 
 **¿Qué harás esta semana?:**    
 **¿Hubo algún obstáculo en el camino?:**    
 
 ## Santiago Sabogal Lozano
-**¿Qué harás esta semana?:**    
-**¿Hubo algún obstáculo en el camino?:**    
+**¿Qué hiciste la semana pasada?:** la semana pasada inicie con el requisito del parseo de la información del pdf.
+
+**¿Qué harás esta semana?:**    esta semana voy a continuar realizando el código para el parseo del pdf.
+
+**¿Hubo algún obstáculo en el camino?:**    hasta el momento no tengo ningún inconveniente.
 
 
 # Weekly 3: 04-09-2024    
@@ -43,7 +50,13 @@
 
 **¿Hubo algún obstáculo en el camino?:**   Esta semana no se me presentaron obstáculos.
 
+## Darieth Farid Sánchez Velásquez
+**¿Qué hiciste la semana pasada?:** 
+**¿Qué harás esta semana?:**    
+**¿Hubo algún obstáculo en el camino?:**    
+
 ## Santiago Sabogal Lozano
+**¿Qué hiciste la semana pasada?:** 
 **¿Qué harás esta semana?:**    
 **¿Hubo algún obstáculo en el camino?:**    
 
@@ -59,10 +72,12 @@
 estaba desarrollando tenía algunos inconvenientes conectando con la base de datos.
 
 ## Darieth Farid Sánchez Velásquez
+**¿Qué hiciste la semana pasada?:** 
 **¿Qué harás esta semana?:**    
 **¿Hubo algún obstáculo en el camino?:**    
 
 ## Santiago Sabogal Lozano
+**¿Qué hiciste la semana pasada?:** 
 **¿Qué harás esta semana?:**    
 **¿Hubo algún obstáculo en el camino?:**    
 
@@ -76,10 +91,12 @@ estaba desarrollando tenía algunos inconvenientes conectando con la base de dat
 **¿Hubo algún obstáculo en el camino?:**   Esta semana no se me presentaron inconvenientes.
 
 ## Darieth Farid Sánchez Velásquez
+**¿Qué hiciste la semana pasada?:** 
 **¿Qué harás esta semana?:**    
 **¿Hubo algún obstáculo en el camino?:**    
 
 ## Santiago Sabogal Lozano
+**¿Qué hiciste la semana pasada?:** 
 **¿Qué harás esta semana?:**    
 **¿Hubo algún obstáculo en el camino?:**    
 
@@ -97,6 +114,7 @@ estaba desarrollando tenía algunos inconvenientes conectando con la base de dat
 **¿Hubo algún obstáculo en el camino?:**    
 
 ## Santiago Sabogal Lozano
+**¿Qué hiciste la semana pasada?:** 
 **¿Qué harás esta semana?:**    
 **¿Hubo algún obstáculo en el camino?:**    
 
