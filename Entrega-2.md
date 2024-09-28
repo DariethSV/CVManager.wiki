@@ -40,6 +40,8 @@ El propósito de este documento es tener un consenso entre los miembros del equi
 
 ## 5.3. Vista física - Diagrama de despliegue
 
+![Deployment_diagram (1)](https://github.com/user-attachments/assets/549c9c60-85e3-436a-9403-9fc777160ee7)
+
 
 # 5. Avances en cuanto a funcionalidad y demostración    
 ![Inicio y registro de usuarios](https://github.com/user-attachments/assets/296b96be-2c9e-42d6-9ed1-a7ec96aac83b)
