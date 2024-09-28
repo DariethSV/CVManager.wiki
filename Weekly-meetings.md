@@ -101,8 +101,10 @@ estaba desarrollando tenía algunos inconvenientes conectando con la base de dat
 **¿Hubo algún obstáculo en el camino?:**    
 
 ## Santiago Sabogal Lozano
-**¿Qué hiciste la semana pasada?:** la semana pasada empecé ....
-**¿Qué harás esta semana?:**    esta semana me debo ir a una competencia con el equipo de balón mano de la universidad entonces no podré realizar muhco pero terminaré los detalles faltantes de mi código para subirlo al repositorio.
+**¿Qué hiciste la semana pasada?:** la semana pasada empecé a trabajar en otro requisito funcional y organicé algunos detalles del requisito del parseo del pdf.
+
+**¿Qué harás esta semana?:**    esta semana me debo ir a una competencia con el equipo de balón mano de la universidad entonces no podré realizar mucho pero terminaré los detalles faltantes de mi código para subirlo al repositorio.
+
 **¿Hubo algún obstáculo en el camino?:**    el obstáculo que se me presentó esta semana es esta competencia que interfiere un poco en mis deberes pero intentaré trabajar lo mayor posible para no permitir que este obstáculo interfiera en el desarrollo del proyecto.
 
 # Weekly 6: 25-09-2024     
@@ -119,9 +121,11 @@ estaba desarrollando tenía algunos inconvenientes conectando con la base de dat
 **¿Hubo algún obstáculo en el camino?:**    
 
 ## Santiago Sabogal Lozano
-**¿Qué hiciste la semana pasada?:** 
-**¿Qué harás esta semana?:**    
-**¿Hubo algún obstáculo en el camino?:**    
+**¿Qué hiciste la semana pasada?:** la semana pasada terminé el requisito del parseo de la información del pdf e intenté publicarlo en el repositorio de git y me surgió un error y alguna información del código se me desconfiguró.
+
+**¿Qué harás esta semana?:**    esta semana me enfocaré en la documentación que necesitamos entregar referente al segundo sprint.
+
+**¿Hubo algún obstáculo en el camino?:**    el obstáculo presentado esta semana fue el problema que tuve subiendo el código al repositorio de git .
 
 # Weekly 7: 02-10-2024    
 
