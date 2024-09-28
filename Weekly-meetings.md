@@ -57,9 +57,11 @@
 **¿Hubo algún obstáculo en el camino?:**    
 
 ## Santiago Sabogal Lozano
-**¿Qué hiciste la semana pasada?:** 
-**¿Qué harás esta semana?:**    
-**¿Hubo algún obstáculo en el camino?:**    
+**¿Qué hiciste la semana pasada?:**   la semana pasada estuve trabajando en el código del parseo del pdf.
+
+**¿Qué harás esta semana?:**    esta semana tengo planeado finalizar el código para el parseo y revisar que otro requisito puedo empezar a implementar.
+
+**¿Hubo algún obstáculo en el camino?:**    no tuve inconvenientes esta semana.
 
 # Weekly 4: 11-09-2024    
 
@@ -78,9 +80,11 @@ estaba desarrollando tenía algunos inconvenientes conectando con la base de dat
 **¿Hubo algún obstáculo en el camino?:**    
 
 ## Santiago Sabogal Lozano
-**¿Qué hiciste la semana pasada?:** 
-**¿Qué harás esta semana?:**    
-**¿Hubo algún obstáculo en el camino?:**    
+**¿Qué hiciste la semana pasada?:**  la semana pasada me tocó cambiar un poco los planes porque me toco implementar de cero el botón para subir pdf debido a que no me funcionó correctamente el realizado por mis compañeros.
+
+**¿Qué harás esta semana?:**    esta semana empezaré a revisar el otro requisito funcional a implementar e iré codificando un poco este.
+
+**¿Hubo algún obstáculo en el camino?:**    esta semana tuve el inconveniente del botón de subir pdf entonces fue el obstáculo que tuve esta semana.
 
 # Weekly 5: 18-09-2024    
 
@@ -97,9 +101,9 @@ estaba desarrollando tenía algunos inconvenientes conectando con la base de dat
 **¿Hubo algún obstáculo en el camino?:**    
 
 ## Santiago Sabogal Lozano
-**¿Qué hiciste la semana pasada?:** 
-**¿Qué harás esta semana?:**    
-**¿Hubo algún obstáculo en el camino?:**    
+**¿Qué hiciste la semana pasada?:** la semana pasada empecé ....
+**¿Qué harás esta semana?:**    esta semana me debo ir a una competencia con el equipo de balón mano de la universidad entonces no podré realizar muhco pero terminaré los detalles faltantes de mi código para subirlo al repositorio.
+**¿Hubo algún obstáculo en el camino?:**    el obstáculo que se me presentó esta semana es esta competencia que interfiere un poco en mis deberes pero intentaré trabajar lo mayor posible para no permitir que este obstáculo interfiera en el desarrollo del proyecto.
 
 # Weekly 6: 25-09-2024     
 
