@@ -9,6 +9,7 @@
 **¿Hubo algún obstáculo en el camino?:**   Hasta el momento no veo ningún obstáculo.
 
 ## Darieth Farid Sánchez Velásquez
+**¿Qué hiciste la semana pasada?:** 
 **¿Qué harás esta semana?:**    
 **¿Hubo algún obstáculo en el camino?:**    
 
