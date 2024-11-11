@@ -36,6 +36,7 @@
 # 6. Funcionalidad y demostración
 
 ## 6.1. Patrones de diseño
+PATRÓN OBSERVER
 
 | **Nombre del patrón**                           |                       Observer                          |
 |-------------------------------------------------|-------------------------------------------------|
@@ -54,19 +55,21 @@
 
 
 
+PATRÓN FACADE
+
 | **Nombre del patrón**                           |                       Facade                          |
 |-------------------------------------------------|-------------------------------------------------|
 | **Clasificación del patrón** (creación, estructura, comportamiento) |                  Estructura      |
 | **Intención** (¿Qué problema pretende resolver el patrón?) |                    Simplificar la interacción entre diferentes módulos de la extensión y el backend. El patrón Facade permite que el código de la extensión (content.js y popup.js) interactúe con el almacenamiento (chrome.storage) y el backend sin preocuparse por los detalles de implementación, facilitando así la gestión de estado.                           |
-| **Aplicabilidad** (Usos comunes y criterios de aplicabilidad del patrón) |                                              |
+| **Aplicabilidad** (Usos comunes y criterios de aplicabilidad del patrón) |                       En este proyecto, Facade es útil cuando: 1) Necesitas centralizar y simplificar las interacciones con chrome.storage para almacenar el estado de detección de formularios o datos del usuario. 2) El frontend de la extensión requiere acceder o actualizar datos en el backend sin un acoplamiento directo a los detalles de almacenamiento.                       |
 | **Estructura** (Diagramas de clases oportunos para describir las clases que intervienen en el patrón) |                                                 |
-| **Participantes** (Enumeración y descripción de las entidades abstractas que participan en el patrón) |               |
-| **Colaboraciones** (Explicación de las interrelaciones que se dan entre los participantes) |                                        |
-| **Consecuencias** (Consecuencias positivas y negativas en el diseño derivadas de la aplicación del patrón) |                         |
+| **Participantes** (Enumeración y descripción de las entidades abstractas que participan en el patrón) |        1) Facade (chrome.storage API): Centraliza el manejo del almacenamiento para los datos de usuario, el estado de formularios y la configuración de la extensión. 2) Clientes (content.js y popup.js): Utilizan la API de la Facade para realizar operaciones de almacenamiento sin preocuparse por los detalles.       |
+| **Colaboraciones** (Explicación de las interrelaciones que se dan entre los participantes) |              El chrome.storage actúa como una Facade entre los scripts de la extensión y el backend, simplificando el almacenamiento y recuperación de datos en el almacenamiento local de Chrome. Esto permite que popup.js y content.js manejen el estado sin gestionar directamente los detalles de almacenamiento.                          |
+| **Consecuencias** (Consecuencias positivas y negativas en el diseño derivadas de la aplicación del patrón) |          **Positivas:** 1) Simplifica el código de la extensión y facilita el mantenimiento al reducir la dependencia de chrome.storage. 2) Si cambia la implementación del almacenamiento, los clientes no necesitan modificaciones. **Negativas:** 1) Puede hacer el sistema más complejo si se centralizan demasiadas operaciones en la Facade.               |
 | **Implementación** (Técnicas o comentarios oportunos de cara a la implementación del patrón) |                                                 |
-| **Código de ejemplo** (Enlace del repositorio en el cual se encuentra el código que implementa el patrón. Si el patrón no se aplicó al proyecto, describa cómo lo implementaría en su proyecto: por qué, en qué parte del código, cómo ...) |           |
-| **Usos conocidos** (Ejemplos de sistemas reales que usan el patrón) |                                                |
-| **Patrones relacionados** (Referencias cruzadas con otros patrones) |                                           |
+| **Código de ejemplo** (Enlace del repositorio en el cual se encuentra el código que implementa el patrón. Si el patrón no se aplicó al proyecto, describa cómo lo implementaría en su proyecto: por qué, en qué parte del código, cómo ...) |    https://github.com/DariethSV/CVManager   (El código actual en popup.js y content.js usa chrome.storage para centralizar el almacenamiento de datos.)           |
+| **Usos conocidos** (Ejemplos de sistemas reales que usan el patrón) |         Aplicaciones y extensiones que gestionan datos de usuario o estado en el almacenamiento local.                                       |
+| **Patrones relacionados** (Referencias cruzadas con otros patrones) |            Adapter que facilita la adaptación de interfaces en combinación con Facade.                               |
 
                                                                                                                                                                                                                                                                         
 
