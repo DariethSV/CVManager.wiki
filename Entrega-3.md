@@ -39,7 +39,7 @@
 
 | **Nombre del patrón**                           |                       Observer                          |
 |-------------------------------------------------|-------------------------------------------------|
-| **Clasificación del patrón** (creación, estructura, comportamiento) |                                                 |
+| **Clasificación del patrón** (creación, estructura, comportamiento) |                  Comportamiento                            |
 | **Intención** (¿Qué problema pretende resolver el patrón?) |                                                 |
 | **Aplicabilidad** (Usos comunes y criterios de aplicabilidad del patrón) |                                                 |
 | **Estructura** (Diagramas de clases oportunos para describir las clases que intervienen en el patrón) |                                                 |
