@@ -45,8 +45,7 @@
 1.La extensión necesita detectar automáticamente la aparición de formularios en la página sin una verificación constante y manual de cambios.
 2.Es necesario que el sistema esté al tanto de los cambios en tiempo real en las páginas web para activar el autocompletado cuando se cumplan ciertas condiciones.                                   |
 | **Estructura** (Diagramas de clases oportunos para describir las clases que intervienen en el patrón) |                                                 |
-| **Participantes** (Enumeración y descripción de las entidades abstractas que participan en el patrón) |         1.Subject (DOM de la página): Fuente de cambios que necesita ser monitoreada.
-2.Observer (MutationObserver): Monitorea el DOM en busca de cambios (como la aparición de un formulario) y ejecuta la función de detección de formulario cuando ocurre un cambio relevante.                                    |
+| **Participantes** (Enumeración y descripción de las entidades abstractas que participan en el patrón) |         1.Subject (DOM de la página): Fuente de cambios que necesita ser monitoreada. 2.Observer (MutationObserver): Monitorea el DOM en busca de cambios (como la aparición de un formulario) y ejecuta la función de detección de formulario cuando ocurre un cambio relevante.            |
 | **Colaboraciones** (Explicación de las interrelaciones que se dan entre los participantes) |              El MutationObserver actúa como observador de los cambios en el DOM de la página. Cuando detecta la presencia de un formulario, se activa detect_form() en content.js, lo cual permite que la extensión inicie el proceso de autocompletado si el formulario es detectado correctamente.                          |
 | **Consecuencias** (Consecuencias positivas y negativas en el diseño derivadas de la aplicación del patrón) |       Positivas:
 -Facilita la detección automática de formularios sin necesidad de hacer sondeo constante.
