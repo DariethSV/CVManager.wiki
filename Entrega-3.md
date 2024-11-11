@@ -52,6 +52,9 @@
 | **Patrones relacionados** (Referencias cruzadas con otros patrones) |     Mediator que puede usarse junto con Observer para coordinar la comunicación entre varios módulos que escuchan eventos en el DOM y Singleton cuando la instancia de MutationObserver es única en la extensión, puede combinarse con Singleton para asegurar que solo se crea un observador de DOM por página.                                            |
 
 
+
+
+
 | **Nombre del patrón**                          | Facade                                                                                                                                                                                                                                                                                                                                                                                             |
 | **Clasificación del patrón**                   | Estructura                                                                                                                                                                                                                                                                                                                                                                                         |
 | **Intención**                                  | Simplificar la interacción entre diferentes módulos de la extensión y el backend. Facade permite que el código de la extensión (`content.js` y `popup.js`) interactúe con el almacenamiento (`chrome.storage`) y el backend sin preocuparse por los detalles de implementación, facilitando la gestión del estado.                                          |
