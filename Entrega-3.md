@@ -47,19 +47,11 @@
 | **Estructura** (Diagramas de clases oportunos para describir las clases que intervienen en el patrón) |                                                 |
 | **Participantes** (Enumeración y descripción de las entidades abstractas que participan en el patrón) |         1.Subject (DOM de la página): Fuente de cambios que necesita ser monitoreada. 2.Observer (MutationObserver): Monitorea el DOM en busca de cambios (como la aparición de un formulario) y ejecuta la función de detección de formulario cuando ocurre un cambio relevante.            |
 | **Colaboraciones** (Explicación de las interrelaciones que se dan entre los participantes) |              El MutationObserver actúa como observador de los cambios en el DOM de la página. Cuando detecta la presencia de un formulario, se activa detect_form() en content.js, lo cual permite que la extensión inicie el proceso de autocompletado si el formulario es detectado correctamente.                          |
-| **Consecuencias** (Consecuencias positivas y negativas en el diseño derivadas de la aplicación del patrón) |       Positivas:
--Facilita la detección automática de formularios sin necesidad de hacer sondeo constante.
--Mantiene el código desacoplado, ya que MutationObserver solo escucha cambios en el DOM sin tener dependencia directa en el contenido específico de la página.
-Negativas:
--Puede impactar el rendimiento si se observa una gran cantidad de nodos o si la estructura de la página cambia con mucha frecuencia.                  |
+| **Consecuencias** (Consecuencias positivas y negativas en el diseño derivadas de la aplicación del patrón) |       **Positivas:** 1) Facilita la detección automática de formularios sin necesidad de hacer sondeo constante. 2) Mantiene el código desacoplado, ya que MutationObserver solo escucha cambios en el DOM sin tener dependencia directa en el contenido específico de la página. **Negativas:** 1)Puede impactar el rendimiento si se observa una gran cantidad de nodos o si la estructura de la página cambia con mucha frecuencia.                  |
 | **Implementación** (Técnicas o comentarios oportunos de cara a la implementación del patrón) |                                                 |
-| **Código de ejemplo** (Enlace del repositorio en el cual se encuentra el código que implementa el patrón. Si el patrón no se aplicó al proyecto, describa cómo lo implementaría en su proyecto: por qué, en qué parte del código, cómo ...) |       https://github.com/DariethSV/CVManager
-Código implementado en content.js con MutationObserver.                                          |
-| **Usos conocidos** (Ejemplos de sistemas reales que usan el patrón) |        -Redes sociales y sistemas de noticias que actualizan automáticamente el contenido cuando hay nuevos posts.
--Páginas de e-commerce que reaccionan a cambios en los filtros o en los resultados de búsqueda en tiempo real.
--Aplicaciones web que monitorean cambios en el DOM para activar funciones contextuales (como autocompletado o sugerencias).                                         |
-| **Patrones relacionados** (Referencias cruzadas con otros patrones) |     -Mediator: Puede usarse junto con Observer para coordinar la comunicación entre varios módulos que escuchan eventos en el DOM.
--Singleton: Si la instancia de MutationObserver es única en la extensión, puede combinarse con Singleton para asegurar que solo se crea un observador de DOM por página.                                            |
+| **Código de ejemplo** (Enlace del repositorio en el cual se encuentra el código que implementa el patrón. Si el patrón no se aplicó al proyecto, describa cómo lo implementaría en su proyecto: por qué, en qué parte del código, cómo ...) |       https://github.com/DariethSV/CVManager   (Código implementado en content.js con MutationObserver.)                                          |
+| **Usos conocidos** (Ejemplos de sistemas reales que usan el patrón) |        Redes sociales y sistemas de noticias que actualizan automáticamente el contenido cuando hay nuevos posts; páginas de e-commerce que reaccionan a cambios en los filtros o en los resultados de búsqueda en tiempo real y aplicaciones web que monitorean cambios en el DOM para activar funciones contextuales (como autocompletado o sugerencias).                                         |
+| **Patrones relacionados** (Referencias cruzadas con otros patrones) |     Mediator que puede usarse junto con Observer para coordinar la comunicación entre varios módulos que escuchan eventos en el DOM y Singleton cuando la instancia de MutationObserver es única en la extensión, puede combinarse con Singleton para asegurar que solo se crea un observador de DOM por página.                                            |
 
 
 
