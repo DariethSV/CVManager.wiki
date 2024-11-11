@@ -37,7 +37,7 @@
 
 ## 6.1. Patrones de diseño
 
-| **Nombre del patrón**                           |                                                 |
+| **Nombre del patrón**                           |                       Observer                          |
 |-------------------------------------------------|-------------------------------------------------|
 | **Clasificación del patrón** (creación, estructura, comportamiento) |                                                 |
 | **Intención** (¿Qué problema pretende resolver el patrón?) |                                                 |
