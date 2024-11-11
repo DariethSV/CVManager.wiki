@@ -71,6 +71,23 @@ PATRÓN FACADE
 | **Usos conocidos** (Ejemplos de sistemas reales que usan el patrón) |         Aplicaciones y extensiones que gestionan datos de usuario o estado en el almacenamiento local.                                       |
 | **Patrones relacionados** (Referencias cruzadas con otros patrones) |            Adapter que facilita la adaptación de interfaces en combinación con Facade.                               |
 
+
+PATRÓN FACADE
+
+| **Nombre del patrón**                           |                       Strtegy                          |
+|-------------------------------------------------|-------------------------------------------------|
+| **Clasificación del patrón** (creación, estructura, comportamiento) |                  Comportamiento       |
+| **Intención** (¿Qué problema pretende resolver el patrón?) |                    Permitir que el proceso de autocompletado de formularios se adapte dinámicamente a diferentes plataformas (Magneto, LinkedIn, etc.) dependiendo de las variaciones en los campos y la estructura de cada formulario.                           |
+| **Aplicabilidad** (Usos comunes y criterios de aplicabilidad del patrón) |                       En este proyecto, Strategy es útil cuando: existen múltiples plataformas de empleo con campos distintos en sus formularios, y se necesita adaptar la lógica de autocompletado según la plataforma detectada y cuando quieres evitar usar condicionales extensos que manejen variaciones de plataformas en el mismo código.                       |
+| **Estructura** (Diagramas de clases oportunos para describir las clases que intervienen en el patrón) |                                |
+| **Participantes** (Enumeración y descripción de las entidades abstractas que participan en el patrón) |        1) Contexto: Selecciona y ejecuta la estrategia de llenado de formulario apropiada. 2) Estrategias concretas: Implementan el llenado específico para cada plataforma (Magneto, LinkedIn, etc.).       |
+| **Colaboraciones** (Explicación de las interrelaciones que se dan entre los participantes) |              content.js selecciona y aplica una estrategia basada en la página detectada, lo que permite cambiar dinámicamente la lógica de autocompletado según la estructura del formulario de cada plataforma.                          |
+| **Consecuencias** (Consecuencias positivas y negativas en el diseño derivadas de la aplicación del patrón) |          **Positivas:** 1) Permite cambiar la lógica de autocompletado sin modificar el código principal. 2) Simplifica el mantenimiento y la escalabilidad cuando se soportan nuevas plataformas. **Negativas:** 1) Puede requerir más código para definir una estrategia por cada plataforma soportada.               |
+| **Implementación** (Técnicas o comentarios oportunos de cara a la implementación del patrón) |                                                 |
+| **Código de ejemplo** (Enlace del repositorio en el cual se encuentra el código que implementa el patrón. Si el patrón no se aplicó al proyecto, describa cómo lo implementaría en su proyecto: por qué, en qué parte del código, cómo ...) |    https://github.com/DariethSV/CVManager   (Este patrón se podría implementar en la lógica de autocompletado en content.js, seleccionando la estrategia según la plataforma.)           |
+| **Usos conocidos** (Ejemplos de sistemas reales que usan el patrón) |         Formularios dinámicos y motores de recomendación en plataformas de empleo y comercio electrónico.                            |
+| **Patrones relacionados** (Referencias cruzadas con otros patrones) |            Factory Method que podría usarse para instanciar las estrategias de autocompletado.                               |
+
                                                                                                                                                                                                                                                                         
 
 
