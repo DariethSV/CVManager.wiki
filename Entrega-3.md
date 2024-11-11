@@ -78,7 +78,7 @@ PATRÓN FACADE
 |-------------------------------------------------|-------------------------------------------------|
 | **Clasificación del patrón** (creación, estructura, comportamiento) |                  Comportamiento       |
 | **Intención** (¿Qué problema pretende resolver el patrón?) |                    Permitir que el proceso de autocompletado de formularios se adapte dinámicamente a diferentes plataformas (Magneto, LinkedIn, etc.) dependiendo de las variaciones en los campos y la estructura de cada formulario.                           |
-| **Aplicabilidad** (Usos comunes y criterios de aplicabilidad del patrón) |                       En este proyecto, Strategy es útil cuando: existen múltiples plataformas de empleo con campos distintos en sus formularios, y se necesita adaptar la lógica de autocompletado según la plataforma detectada y cuando quieres evitar usar condicionales extensos que manejen variaciones de plataformas en el mismo código.                       |
+| **Aplicabilidad** (Usos comunes y criterios de aplicabilidad del patrón) |                       Strategy es útil cuando: existen múltiples plataformas de empleo con campos distintos en sus formularios, y se necesita adaptar la lógica de autocompletado según la plataforma detectada y cuando quieres evitar usar condicionales extensos que manejen variaciones de plataformas en el mismo código.                       |
 | **Estructura** (Diagramas de clases oportunos para describir las clases que intervienen en el patrón) |                                |
 | **Participantes** (Enumeración y descripción de las entidades abstractas que participan en el patrón) |        1) Contexto: Selecciona y ejecuta la estrategia de llenado de formulario apropiada. 2) Estrategias concretas: Implementan el llenado específico para cada plataforma (Magneto, LinkedIn, etc.).       |
 | **Colaboraciones** (Explicación de las interrelaciones que se dan entre los participantes) |              content.js selecciona y aplica una estrategia basada en la página detectada, lo que permite cambiar dinámicamente la lógica de autocompletado según la estructura del formulario de cada plataforma.                          |
@@ -89,6 +89,25 @@ PATRÓN FACADE
 | **Patrones relacionados** (Referencias cruzadas con otros patrones) |            Factory Method que podría usarse para instanciar las estrategias de autocompletado.                               |
 
                                                                                                                                                                                                                                                                         
+
+
+PATRÓN COMMAND
+
+| **Nombre del patrón**                           |                       Command                          |
+|-------------------------------------------------|-------------------------------------------------|
+| **Clasificación del patrón** (creación, estructura, comportamiento) |                  Comportamiento       |
+| **Intención** (¿Qué problema pretende resolver el patrón?) |                    Estandarizar la ejecución de acciones en la extensión, como abrir el popup o procesar datos del formulario, encapsulando cada solicitud como un comando separado. Esto permite modularizar las acciones y reducir el acoplamiento.                           |
+| **Aplicabilidad** (Usos comunes y criterios de aplicabilidad del patrón) |                       Command es útil cuando: 1) La extensión requiere acciones diversas (como autocompletar, abrir el popup, etc.) y necesitas que cada acción sea manejada de manera modular. 2) Las acciones necesitan ser ejecutadas bajo demanda desde distintos módulos (popup.js y content.js).                      |
+| **Estructura** (Diagramas de clases oportunos para describir las clases que intervienen en el patrón) |                                |
+| **Participantes** (Enumeración y descripción de las entidades abstractas que participan en el patrón) |          1) Invoker (chrome.runtime): Envía los mensajes que actúan como comandos para activar diferentes funciones en la extensión. 2) ConcreteCommands (acciones específicas): Implementan acciones como open_popup o FORM_DATA en función de los mensajes recibidos.               |
+| **Colaboraciones** (Explicación de las interrelaciones que se dan entre los participantes) |              chrome.runtime.onMessage actúa como Invoker para enviar y recibir mensajes, que activan los comandos en popup.js o content.js. Cada comando ejecuta la acción necesaria de acuerdo con el mensaje recibido.                          |
+| **Consecuencias** (Consecuencias positivas y negativas en el diseño derivadas de la aplicación del patrón) |          **Positivas:** 1) Permite manejar acciones de manera flexible y modular. 2) Facilita la adición de nuevos comandos sin modificar el código principal.**Negativas:** 1) Podría incrementar la complejidad si se definen muchos comandos pequeños.               |
+| **Implementación** (Técnicas o comentarios oportunos de cara a la implementación del patrón) |                                                 |
+| **Código de ejemplo** (Enlace del repositorio en el cual se encuentra el código que implementa el patrón. Si el patrón no se aplicó al proyecto, describa cómo lo implementaría en su proyecto: por qué, en qué parte del código, cómo ...) |    https://github.com/DariethSV/CVManager   (Este patrón está presente en el uso de chrome.runtime.sendMessage para activar acciones en el popup.)           |
+| **Usos conocidos** (Ejemplos de sistemas reales que usan el patrón) |         Manejo de acciones en interfaces de usuario dinámicas.                            |
+| **Patrones relacionados** (Referencias cruzadas con otros patrones) |            Chain of Responsibility que podría extender Command para pasar comandos entre distintos receptores.                            |
+
+
 
 
 
