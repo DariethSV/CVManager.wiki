@@ -195,21 +195,27 @@ Esto permite cambiar la lógica de procesamiento de mensajes en el receptor sin 
 **Creador**    
 * Extensión: La función create_dict_labels_inputs actúa como creadora del diccionario que vincula labels con inputs, ya que esta función tiene acceso a los datos necesarios para crear esa estructura.    
 * Django: En register_user, la función actúa como creadora del usuario Customer, pues recibe y valida los datos necesarios para crear la instancia de usuario.    
+
 **Controlador**    
 * Extensión: La función detect_form en content.js actúa como un controlador al detectar la presencia de un formulario, activar el popup, y enviar los datos necesarios al backend. Controla el flujo de datos y decide si se debe mostrar el popup.    
 * Django: La función register_user actúa como un controlador al coordinar el proceso de validación, creación y respuesta al frontend para el registro de usuarios.    
+
 **Polimorfismo**    
 * Extensión: En content.js, el listener de mensajes (chrome.runtime.onMessage.addListener) utiliza una estructura condicional que permite manejar diferentes tipos de mensajes (SEND_MATCHED_DICT, set_login_status). Esto muestra un ejemplo de polimorfismo, donde la misma función maneja múltiples tipos de mensajes.    
-* Django: En las vistas match_inputs_info_resume y match_inputs_info_resume_uploaded, el polimorfismo se evidencia al permitir que ambas funciones trabajen con diferentes tipos de currículums (almacenados y subidos), aunque su estructura y lógica de emparejamiento sean similares.    
+* Django: En las vistas match_inputs_info_resume y match_inputs_info_resume_uploaded, el polimorfismo se evidencia al permitir que ambas funciones trabajen con diferentes tipos de currículums (almacenados y subidos), aunque su estructura y lógica de emparejamiento sean similares.     
+
 **Fabricación Pura**    
 * Extensión: La función clean_label es un ejemplo de fabricación pura, ya que realiza una tarea específica (limpieza de etiquetas) sin depender del estado de otros elementos del código. Solo toma un parámetro y devuelve un valor limpio.    
 * Django: La función extract_content_pdf también es un ejemplo de fabricación pura, ya que toma la ruta de un archivo PDF, procesa el contenido y devuelve el texto extraído sin depender de estados externos.    
+
 **Indirección**    
 * Extensión: En el archivo content.js, el uso de chrome.runtime.sendMessage y chrome.runtime.onMessage permite la comunicación indirecta entre el contenido de la página y el popup. Esto es un ejemplo de indirección, ya que el popup y la página no se comunican directamente sino a través de la API de Chrome.    
 * Django: En el manejo de usuarios en register_user, el código utiliza modelos (como Customer y Admin_Custom_User) para manejar los datos de los usuarios en lugar de interactuar directamente con la base de datos, lo que permite una capa de indirección.    
+
 **Variaciones Protegidas**    
 * Extensión: El código está diseñado para manejar diferentes tipos de mensajes en content.js (SEND_MATCHED_DICT, set_login_status), lo cual protege al código contra cambios futuros si se añaden nuevos mensajes, ya que la estructura condicional puede adaptarse sin modificar el flujo principal.    
 * Django: La separación de match_inputs_info_resume y match_inputs_info_resume_uploaded permite que, si se agregan más tipos de currículums, cada uno pueda tener su propia lógica de procesamiento sin afectar a las otras funciones de emparejamiento. Esto protege al código de variaciones en el manejo de diferentes tipos de currículums.    
+
 ## 5.3. Clean Code
 
 **Nombres Claros y Significativos**    
