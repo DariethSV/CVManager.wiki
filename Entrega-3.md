@@ -124,6 +124,29 @@ Link al Sprint Backlog en GitHub: https://github.com/users/DariethSV/projects/1/
 
 ## 4.4. Persistencia
 
+Para el modelo de persistencia de este proyecto, aquí tienes una respuesta completa que incluye el motor de persistencia y su justificación:
+
+---
+
+### Persistencia
+
+**Motor de Persistencia Utilizado:**  
+SQLite
+
+**Modelo de Persistencia:**  
+El sistema utiliza una base de datos SQL (SQLite) para almacenar información persistente relacionada con los usuarios, hojas de vida, configuraciones, y el historial de autocompletado. La base de datos almacena los siguientes modelos:
+
+- **Customer:** Almacena la información básica del usuario, incluyendo los campos `resume_used` y `resume_uploaded_used`, que indican la hoja de vida seleccionada por el usuario.
+- **Resume:** Almacena las hojas de vida creadas dentro de la aplicación, permitiendo su uso para el autocompletado de formularios en distintas plataformas de empleo.
+- **Resume_Uploaded:** Almacena las hojas de vida que el usuario ha subido en formato PDF. Este modelo incluye tanto el path del archivo como el contenido extraído, facilitando el procesamiento y asociación de los datos en los formularios.
+
+**Justificación del Uso de SQLite:**  
+
+- **Ligereza y Simplicidad:** SQLite es un motor de base de datos ligero y fácil de configurar, ideal para aplicaciones de tamaño medio o para entornos de desarrollo rápido como una extensión de navegador.
+- **Integración con Django:** Django viene configurado por defecto para trabajar con SQLite, lo que facilita su uso sin requerir configuraciones adicionales. Esto permite a los desarrolladores centrarse en el desarrollo de funcionalidades en lugar de en la administración de bases de datos complejas.
+- **Persistencia Local para Pruebas y Desarrollo:** Dado que el proyecto se centra en el manejo de información de usuario (hojas de vida, datos de autocompletado, historial de uso), SQLite es suficiente para almacenar y consultar estos datos de manera eficiente sin necesidad de un sistema de base de datos más complejo.
+  
+SQLite proporciona una solución adecuada y escalable para este proyecto, ofreciendo persistencia de datos con una configuración mínima, lo que resulta en una gestión de datos efectiva y adecuada para las necesidades actuales del proyecto.
 
 # 5. Principios y patrones de diseño
 
