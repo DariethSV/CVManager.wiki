@@ -145,15 +145,119 @@ SQLite proporciona una solución adecuada y escalable para este proyecto, ofreci
 # 5. Principios y patrones de diseño
 
 ## 5.1. Principios SOLID
+**Single Responsibility Principle**
+* Cada función en el archivo popup.js tiene una única responsabilidad, como redirect_to_customer_view() para mostrar la vista de cliente, log_out() para gestionar el cierre de sesión y check_customer_resume() para verificar si el cliente tiene una hoja de vida. Por ejemplo: Esta función se encarga únicamente del cierre de sesión, eliminando la información del usuario y refrescando la página. No realiza ninguna otra tarea, cumpliendo así el SRP.    
+![image](https://github.com/user-attachments/assets/7bd8cecd-d49a-4f5a-aa72-f11eb9a60fff)
+
+* También podemos presencia este principio en las views de Django, como por ejemplo en la app Access la view encargada de registrar usuarios llamada register_user se encarga exclusivamente de manejar el registro de un usuario, desde las validaciones hasta la creación del usuario, y no incluye ninguna otra lógica que no esté relacionada con el registro.
+
+![image](https://github.com/user-attachments/assets/d64be5a0-b663-4d92-8ef5-45cf02f31c33)
 
 
-## 5.2. Patrones GRASP
+**Open/Closed Principle**
+* La estructura del listener de mensajes en content.js permite que se añadan nuevas acciones en el futuro sin modificar el bloque existente, gracias al uso de un if con diferentes tipos de mensajes.    
+![image](https://github.com/user-attachments/assets/80e9d7d5-6e53-4572-ac5b-1c3287fb6a1b)
+Esto cumple con el OCP porque, si se necesita implementar una nueva acción, solo se debe agregar un nuevo caso else if, sin alterar la estructura existente.    
+
+* En django la estructura de match_inputs_info_resume y match_inputs_info_resume_uploaded permite manejar diferentes fuentes de currículums sin cambiar la lógica principal del emparejamiento.
+
+**Liskov Substitution Principle**
+* en este caso, el código de la extensión no muestra clases o herencia que puedan aplicar directamente este principio, ya que el código está estructurado en funciones y módulos. Sin embargo, el código sigue la idea básica de que cada función es intercambiable dentro de su propósito, como las funciones redirect_to_customer_view() y redirect_to_admin_view() en popup.js, que son intercambiables en función del tipo de usuario.    
+* En Django aunque no se utiliza herencia directa en este código, la separación entre Customer y Admin_Custom_User en el modelo permite que funciones como authenticate y login puedan trabajar con ambos tipos de usuario de forma intercambiable. Esto se observa en la función login_user:    
+![image](https://github.com/user-attachments/assets/05f74421-545f-4331-b79b-64052d0d7ef9)
 
 
+**Interface Segregation Principle**
+* redirect_to_customer_view() y redirect_to_admin_view() muestran vistas diferentes basadas en el tipo de usuario sin mezclar funcionalidad. Estas funciones solo contienen la lógica para manejar las vistas específicas, en lugar de un enfoque general que mezcle vistas de cliente y administrador.
+![image](https://github.com/user-attachments/assets/6df9081a-44b0-4464-842e-1f7ddeeb2866)
+* En Django La función register_user verifica si el usuario es un cliente o administrador y maneja cada caso por separado. Esto evita que ambos tipos de usuarios dependan de funcionalidades que no les son relevantes, como se ve en register_user y login_user. Al tener funciones separadas para subir, emparejar, y guardar currículums (upload_resume, match_inputs_info_resume, etc.), se evita que las vistas dependan de funcionalidades no requeridas para la lógica de cada tarea.    
+
+**Dependency Inversion Principle**
+chrome.runtime.sendMessage se utiliza en detect_form() para enviar un mensaje sin depender de una implementación específica del receptor. Esto significa que, independientemente de qué componente reciba el mensaje, la funcionalidad se mantiene.
+![image](https://github.com/user-attachments/assets/85835101-d4a6-4828-8cca-a64623947f65)
+Esto permite cambiar la lógica de procesamiento de mensajes en el receptor sin modificar la forma en que detect_form() envía los datos, cumpliendo con el DIP.    
+
+*En Django El código en la función extract_content_pdf depende de pdfplumber para extraer el contenido de archivos PDF. Sin embargo, el diseño de la función hace posible reemplazar pdfplumber por otra librería en el futuro, simplemente modificando esta función sin cambiar el código que depende de ella.
+
+## 5.2. Patrones GRASP    
+**Bajo Acoplamiento**    
+* Extensión: En el archivo content.js, el uso de eventos para la comunicación entre el contenido de la página y el popup (usando chrome.runtime.sendMessage y chrome.runtime.onMessage) permite un bajo acoplamiento, ya que el código de la página y el popup pueden cambiar independientemente sin afectar su funcionamiento mutuo.    
+* Django: En las vistas de Django, el uso de JsonResponse para responder a las solicitudes permite que el frontend (la extensión) esté desacoplado de la lógica del backend, ya que solo necesita recibir datos en formato JSON sin preocuparse por los detalles de implementación.    
+
+**Alta Cohesión**    
+* Extensión: Cada función tiene una única tarea específica, como detect_form, que se encarga exclusivamente de detectar la presencia de un formulario y enviar el mensaje correspondiente al popup.    
+* Django: En el archivo de vistas, cada función (register_user, login_user, upload_resume) tiene una alta cohesión porque se enfocan en una tarea específica (registro, inicio de sesión, carga de currículum) y no incluyen funcionalidades no relacionadas.    
+
+**Experto**    
+* Extensión: La función create_dict_labels_inputs en content.js sigue el principio de "experto", ya que esta función utiliza los datos de labels y sus atributos para crear el diccionario {(texto del label) : (id del input asociado)}, una tarea que requiere conocer detalles de los elementos del formulario.    
+* Django: En upload_resume, la función extract_content_pdf se encarga de extraer el contenido del PDF porque tiene el conocimiento especializado sobre cómo procesar el archivo PDF usando pdfplumber.    
+
+**Creador**    
+* Extensión: La función create_dict_labels_inputs actúa como creadora del diccionario que vincula labels con inputs, ya que esta función tiene acceso a los datos necesarios para crear esa estructura.    
+* Django: En register_user, la función actúa como creadora del usuario Customer, pues recibe y valida los datos necesarios para crear la instancia de usuario.    
+**Controlador**    
+* Extensión: La función detect_form en content.js actúa como un controlador al detectar la presencia de un formulario, activar el popup, y enviar los datos necesarios al backend. Controla el flujo de datos y decide si se debe mostrar el popup.    
+* Django: La función register_user actúa como un controlador al coordinar el proceso de validación, creación y respuesta al frontend para el registro de usuarios.    
+**Polimorfismo**    
+* Extensión: En content.js, el listener de mensajes (chrome.runtime.onMessage.addListener) utiliza una estructura condicional que permite manejar diferentes tipos de mensajes (SEND_MATCHED_DICT, set_login_status). Esto muestra un ejemplo de polimorfismo, donde la misma función maneja múltiples tipos de mensajes.    
+* Django: En las vistas match_inputs_info_resume y match_inputs_info_resume_uploaded, el polimorfismo se evidencia al permitir que ambas funciones trabajen con diferentes tipos de currículums (almacenados y subidos), aunque su estructura y lógica de emparejamiento sean similares.    
+**Fabricación Pura**    
+* Extensión: La función clean_label es un ejemplo de fabricación pura, ya que realiza una tarea específica (limpieza de etiquetas) sin depender del estado de otros elementos del código. Solo toma un parámetro y devuelve un valor limpio.    
+* Django: La función extract_content_pdf también es un ejemplo de fabricación pura, ya que toma la ruta de un archivo PDF, procesa el contenido y devuelve el texto extraído sin depender de estados externos.    
+**Indirección**    
+* Extensión: En el archivo content.js, el uso de chrome.runtime.sendMessage y chrome.runtime.onMessage permite la comunicación indirecta entre el contenido de la página y el popup. Esto es un ejemplo de indirección, ya que el popup y la página no se comunican directamente sino a través de la API de Chrome.    
+* Django: En el manejo de usuarios en register_user, el código utiliza modelos (como Customer y Admin_Custom_User) para manejar los datos de los usuarios en lugar de interactuar directamente con la base de datos, lo que permite una capa de indirección.    
+**Variaciones Protegidas**    
+* Extensión: El código está diseñado para manejar diferentes tipos de mensajes en content.js (SEND_MATCHED_DICT, set_login_status), lo cual protege al código contra cambios futuros si se añaden nuevos mensajes, ya que la estructura condicional puede adaptarse sin modificar el flujo principal.    
+* Django: La separación de match_inputs_info_resume y match_inputs_info_resume_uploaded permite que, si se agregan más tipos de currículums, cada uno pueda tener su propia lógica de procesamiento sin afectar a las otras funciones de emparejamiento. Esto protege al código de variaciones en el manejo de diferentes tipos de currículums.    
 ## 5.3. Clean Code
 
+**Nombres Claros y Significativos**    
+* Extensión: Los nombres de las funciones y variables son descriptivos. Por ejemplo, en content.js, las funciones detect_form, create_dict_labels_inputs, y get_first_visible_input son bastante claras en cuanto a su propósito. Los nombres de variables como matched_dict y dict_labels_inputs también describen bien su contenido.    
+* Django: En las vistas de Django, los nombres de las funciones, como register_user, login_user, y upload_resume, indican claramente sus responsabilidades. Esto facilita entender el propósito de cada función sin necesidad de comentarios extensivos.    
 
-# 6. Funcionalidad y demostración
+**Funciones Pequeñas y Enfocadas**    
+* Extensión: Cada función tiene un propósito específico y realiza una tarea en particular. Por ejemplo, clean_label solo se encarga de limpiar el texto de un label, y create_dict_labels_inputs crea un diccionario de etiquetas e inputs. Estas funciones son pequeñas y hacen solo una cosa, lo cual facilita su comprensión.    
+* Django: En las vistas, cada función como register_user, login_user, y custom_logout_view se enfoca en un aspecto del flujo de autenticación de usuario, manteniéndose concisas y bien definidas en su propósito.    
+
+**Evitar Comentarios Extensos e Innecesarios**     
+* Extensión: No hay comentarios excesivos en el código de content.js, ya que la mayoría de las funciones son autoexplicativas. La estructura y nombres de las funciones hacen que los comentarios no sean necesarios.    
+* Django: El código de Django también es en su mayoría autoexplicativo, aunque podría beneficiarse de algunos comentarios en áreas complejas como match_inputs_info_resume y match_inputs_info_resume_uploaded, donde se utilizan prompts complejos y procesamiento de respuestas de la API.    
+
+**Principio DRY (Don’t Repeat Yourself)**
+* Extensión: El código evita la duplicación en gran medida. Por ejemplo, el uso de create_dict_labels_inputs permite que el código reutilice el diccionario de etiquetas e inputs en varias partes sin tener que recrearlo.
+* Django: La lógica de autenticación y de emparejamiento de inputs con currículums evita duplicación al dividirse en funciones específicas. La función match_inputs_info_resume se encarga de emparejar datos del currículum almacenado, mientras que match_inputs_info_resume_uploaded hace lo mismo para currículums subidos, manteniendo cada una su responsabilidad sin duplicar lógica innecesariamente.     
+
+**Mantener la Cohesión y Reducir el Acoplamiento**    
+* Extensión: La estructura de content.js es cohesiva, ya que cada parte del archivo se enfoca en una tarea específica relacionada con el formulario y el popup. El uso de chrome.runtime.sendMessage y chrome.runtime.onMessage reduce el acoplamiento entre el popup y el contenido de la página.    
+* Django: Las vistas están diseñadas para manejar tareas específicas y se mantienen cohesionadas. Por ejemplo, la vista register_user solo se encarga de la lógica de registro, mientras que login_user solo maneja el inicio de sesión. Esto reduce el acoplamiento y hace que cada vista sea independiente.    
+
+**Código Legible y Formateado Consistentemente**    
+* Extensión y Django: El código está bien formateado en ambas secciones, con una estructura de sangría adecuada y organización en bloques lógicos. Las funciones y bloques de código están separados por líneas en blanco, lo que facilita la lectura y comprensión.    
+
+**Manejo Claro de Errores***    
+* Extensión: En popup.js, el manejo de errores se hace mediante alertas con SweetAlert cuando ocurre un error durante el registro, inicio de sesión, o la carga de currículum, mostrando mensajes claros al usuario.    
+* Django: En las vistas de Django, los errores se manejan mediante JsonResponse con mensajes específicos. Por ejemplo, en register_user, se verifica si el email ya existe o si las contraseñas no coinciden, y se envían mensajes de error claros en la respuesta JSON.    
+
+**Evitar el Uso de Números y Cadenas Mágicas**    
+* Extensión: El código evita el uso de números y cadenas mágicas, aunque en algunos casos podría beneficiarse de constantes descriptivas. Por ejemplo, el valor true o false para el estado de inicio de sesión se almacena en localStorage con claves específicas, pero podría ser útil usar constantes para estos valores.    
+
+**Minimizar el Alcance de las Variables**    
+* Extensión: En content.js, las variables como matched_dict y dict_labels_inputs tienen un alcance local, lo cual ayuda a evitar problemas de alcance. Las variables se declaran dentro de las funciones en lugar de estar en el ámbito global.    
+* Django: En las vistas de Django, las variables también están bien limitadas en su alcance. Por ejemplo, en register_user, las variables email, name, password, y confirm_password se limitan al contexto de la función.    
+
+**Escribir Código Fácil de Probar**    
+* Extensión: El código en content.js y popup.js está estructurado de manera que sería fácil de probar, especialmente funciones como create_dict_labels_inputs y clean_label, que no dependen de estados externos y pueden ser probadas de forma aislada.    
+* Django: En Django, las vistas están organizadas de tal manera que las validaciones y la creación de usuarios en register_user pueden ser probadas de forma unitaria. El uso de JsonResponse en los puntos de error y éxito también facilita la verificación de resultados en pruebas automatizadas.    
+
+**Separación de Consultas y Comandos**
+* Extensión: El código respeta este principio. Las funciones que realizan actualizaciones, como detect_form (que cambia el estado de popup_opened) no devuelven valores, mientras que funciones como create_dict_labels_inputs devuelven datos sin cambiar el estado del programa.    
+* Django: En check_customer_resume, la función consulta si el usuario tiene una hoja de vida, pero no altera el estado del sistema. Esto separa claramente las funciones de consulta y comando en la aplicación.    
+
+**Evitar las Clases y Métodos Redundantes**    
+* Extensión: El código no presenta clases innecesarias y se mantiene enfocado en funciones individuales que realizan tareas específicas.    
+* Django: No hay clases innecesarias en las vistas de Django; solo se usan funciones que tienen una responsabilidad específica. El código se mantiene simple y evita la complejidad de clases adicionales cuando no son necesarias.    
+# 6. Funcionalidad y demostración    
 
 ## 6.1. Patrones de diseño
 PATRÓN OBSERVER
