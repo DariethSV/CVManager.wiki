@@ -124,12 +124,6 @@ Link al Sprint Backlog en GitHub: https://github.com/users/DariethSV/projects/1/
 
 ## 4.4. Persistencia
 
-Para el modelo de persistencia de este proyecto, aquí tienes una respuesta completa que incluye el motor de persistencia y su justificación:
-
----
-
-### Persistencia
-
 **Motor de Persistencia Utilizado:**  
 SQLite
 
