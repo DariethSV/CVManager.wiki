@@ -8,10 +8,10 @@
 
 **¿Hubo algún obstáculo en el camino?:**   Hasta el momento no veo ningún obstáculo.
 
-## Darieth Farid Sánchez Velásquez
-**¿Qué hiciste la semana pasada?:** 
-**¿Qué harás esta semana?:**    
-**¿Hubo algún obstáculo en el camino?:**    
+## Darieth Farid Sánchez Velásquez    
+**¿Qué hiciste la semana pasada?:** Se terminó de realizar la primera entrega    
+**¿Qué harás esta semana?:** Empezar a hacer algunas correcciones sobre el sprint pasado, también de algunos requisitos y asignar los próximos requisitos a realizar    
+**¿Hubo algún obstáculo en el camino?:** No    
 
 ## Santiago Sabogal Lozano
 **¿Qué hiciste la semana pasada?:**   la semana pasada terminé la documentación que se me había asignado de la entrega del primer sprint.
@@ -30,9 +30,9 @@
 **¿Hubo algún obstáculo en el camino?:**   Esta semana se me presento este breve obstáculo en el código pero con ayuda de mis compañeros estamos trabajando en solucionarlo.
 
 ## Darieth Farid Sánchez Velásquez
-**¿Qué hiciste la semana pasada?:** 
-**¿Qué harás esta semana?:**    
-**¿Hubo algún obstáculo en el camino?:**    
+**¿Qué hiciste la semana pasada?:** Se distribuyó y corrigió algunos requisitos
+**¿Qué harás esta semana?:** Empezar a desarrollar y buscar alternativa para mejorar el autocompletado del formulario
+**¿Hubo algún obstáculo en el camino?:** En muchas páginas de internet el DOM que tenían era algo confuso lo que dificultad elegir una variable de selección para autocompletar la información en los formularios
 
 ## Santiago Sabogal Lozano
 **¿Qué hiciste la semana pasada?:** la semana pasada inicie con el requisito del parseo de la información del pdf.
@@ -52,9 +52,9 @@
 **¿Hubo algún obstáculo en el camino?:**   Esta semana no se me presentaron obstáculos.
 
 ## Darieth Farid Sánchez Velásquez
-**¿Qué hiciste la semana pasada?:** 
-**¿Qué harás esta semana?:**    
-**¿Hubo algún obstáculo en el camino?:**    
+**¿Qué hiciste la semana pasada?:** Mejoré el autocompletado de formularios, implementando una inteligencia artificial de groq el cual se entrenó con información el cual le permite reconocer lenguaje natural y clasificarlo con un prompt     
+**¿Qué harás esta semana?:** Empezaré a realizar el requisito que permitirá seleccionar la hoja de vida con la información que se quiera autocompletar     
+**¿Hubo algún obstáculo en el camino?:** No    
 
 ## Santiago Sabogal Lozano
 **¿Qué hiciste la semana pasada?:**   la semana pasada estuve trabajando en el código del parseo del pdf.
@@ -75,9 +75,9 @@
 estaba desarrollando tenía algunos inconvenientes conectando con la base de datos.
 
 ## Darieth Farid Sánchez Velásquez
-**¿Qué hiciste la semana pasada?:** 
-**¿Qué harás esta semana?:**    
-**¿Hubo algún obstáculo en el camino?:**    
+**¿Qué hiciste la semana pasada?:** Terminé de implementar el requisito que permite seleccionar la hoja de vida del usuario con la información con la que autocompletará el formulario        
+**¿Qué harás esta semana?:** Empezaré a realizar mejoras en cuanto a la visualización de la extensión de navegador    
+**¿Hubo algún obstáculo en el camino?:** No    
 
 ## Santiago Sabogal Lozano
 **¿Qué hiciste la semana pasada?:**  la semana pasada me tocó cambiar un poco los planes porque me toco implementar de cero el botón para subir pdf debido a que no me funcionó correctamente el realizado por mis compañeros.
@@ -95,10 +95,10 @@ estaba desarrollando tenía algunos inconvenientes conectando con la base de dat
 
 **¿Hubo algún obstáculo en el camino?:**   Esta semana no se me presentaron inconvenientes.
 
-## Darieth Farid Sánchez Velásquez
-**¿Qué hiciste la semana pasada?:** 
-**¿Qué harás esta semana?:**    
-**¿Hubo algún obstáculo en el camino?:**    
+## Darieth Farid Sánchez Velásquez    
+**¿Qué hiciste la semana pasada?:** Terminé de mejorar un poco el estilo de la extensión de navegador     
+**¿Qué harás esta semana?:** Hablar sobre una nueva vista de cómo funcionaría la interacción con el usuario y la navegador    
+**¿Hubo algún obstáculo en el camino?:** No    
 
 ## Santiago Sabogal Lozano
 **¿Qué hiciste la semana pasada?:** la semana pasada empecé a trabajar en otro requisito funcional y organicé algunos detalles del requisito del parseo del pdf.
@@ -116,9 +116,10 @@ estaba desarrollando tenía algunos inconvenientes conectando con la base de dat
 
 **¿Hubo algún obstáculo en el camino?:**   Esta semana no se me presentaron inconvenientes.
 
-## Darieth Farid Sánchez Velásquez
-**¿Qué harás esta semana?:**    
-**¿Hubo algún obstáculo en el camino?:**    
+## Darieth Farid Sánchez Velásquez    
+**¿Qué hiciste la semana pasada?:** Le comenté al equipo acerca de la interacción del usuario con las funcionalidades de la extensión de navegador y creimos conveniente en usar Django principalmente para que el usuario interactúe con una aplicación web y la extensión de navegador sea para el autocompletado de formularios    
+**¿Qué harás esta semana?:** Implementar los cambios necesario para que funcione con punto de vista elegido    
+**¿Hubo algún obstáculo en el camino?:** No     
 
 ## Santiago Sabogal Lozano
 **¿Qué hiciste la semana pasada?:** la semana pasada terminé el requisito del parseo de la información del pdf e intenté publicarlo en el repositorio de git y me surgió un error y alguna información del código se me desconfiguró.
@@ -130,55 +131,84 @@ estaba desarrollando tenía algunos inconvenientes conectando con la base de dat
 # Weekly 7: 02-10-2024    
 
 ## Salomé Serna Restrepo
+**¿Qué hiciste la semana pasada?:**    
 **¿Qué harás esta semana?:**    
 **¿Hubo algún obstáculo en el camino?:**    
 
 ## Darieth Farid Sánchez Velásquez
-**¿Qué harás esta semana?:**    
-**¿Hubo algún obstáculo en el camino?:**    
+**¿Qué hiciste la semana pasada?:** Se empezó a enfocar en los templates de Django en los que interactuará el usuario
+**¿Qué harás esta semana?:** Validar que la detección de formularios solo se active cuando el usuario haya iniciado sesión, y empezar a implementar el autocompletado de formularios con hojas de vida que se hayan subido en formato pdf    
+**¿Hubo algún obstáculo en el camino?:** Hubo ocasiones donde el popup.js y content.js no se comunicaban correctamente y esto provocaba que la extensión de navegador no detectara formularios
 
-## Santiago Sabogal Lozano
+## Santiago Sabogal Lozano    
+**¿Qué hiciste la semana pasada?:**    
 **¿Qué harás esta semana?:**    
 **¿Hubo algún obstáculo en el camino?:**    
 
 # Weekly 8: 09-10-2024    
 
 ## Salomé Serna Restrepo
+**¿Qué hiciste la semana pasada?:**    
 **¿Qué harás esta semana?:**    
 **¿Hubo algún obstáculo en el camino?:**    
 
-## Darieth Farid Sánchez Velásquez
-**¿Qué harás esta semana?:**    
-**¿Hubo algún obstáculo en el camino?:**    
+## Darieth Farid Sánchez Velásquez    
+**¿Qué hiciste la semana pasada?:** Implementar el autocompletado de formulario con la información de la hoja de vida subida 
+**¿Qué harás esta semana?:** Corregir algunos errores que se tenía en el parseo de la información de la hoja de vida de pdf
+**¿Hubo algún obstáculo en el camino?:** No.    
 
-## Santiago Sabogal Lozano
+## Santiago Sabogal Lozano    
+**¿Qué hiciste la semana pasada?:**    
 **¿Qué harás esta semana?:**    
 **¿Hubo algún obstáculo en el camino?:**    
 
 # Weekly 9: 16-10-2024    
 
 ## Salomé Serna Restrepo
+**¿Qué hiciste la semana pasada?:**    
 **¿Qué harás esta semana?:**    
 **¿Hubo algún obstáculo en el camino?:**    
 
-## Darieth Farid Sánchez Velásquez
-**¿Qué harás esta semana?:**    
-**¿Hubo algún obstáculo en el camino?:**    
+## Darieth Farid Sánchez Velásquez    
+**¿Qué hiciste la semana pasada?:** Completar las correcciones de algunos errores    
+**¿Qué harás esta semana?:** Apoyar a mis compañeros de equipo en sus funcionalidades    
+**¿Hubo algún obstáculo en el camino?:** No     
 
-## Santiago Sabogal Lozano
+## Santiago Sabogal Lozano    
+**¿Qué hiciste la semana pasada?:**    
 **¿Qué harás esta semana?:**    
-**¿Hubo algún obstáculo en el camino?:**    
+**¿Hubo algún obstáculo en el camino?:**   
 
 # Weekly 10: 23-10-2024    
 
 ## Salomé Serna Restrepo
+**¿Qué hiciste la semana pasada?:**    
 **¿Qué harás esta semana?:**    
 **¿Hubo algún obstáculo en el camino?:**    
 
-## Darieth Farid Sánchez Velásquez
+## Darieth Farid Sánchez Velásquez    
+**¿Qué hiciste la semana pasada?:** Ayudé a mis compañeros con algunas dudas acerca de los requisitos a implementar y como se podían implementar    
+**¿Qué harás esta semana?:** Implementar algunas mejoras y separación de responsabilidades en el código    
+**¿Hubo algún obstáculo en el camino?:** No.    
+
+## Santiago Sabogal Lozano    
+**¿Qué hiciste la semana pasada?:**    
+**¿Qué harás esta semana?:**    
+**¿Hubo algún obstáculo en el camino?:**   
+
+# Weekly 11: 30-10-2024    
+
+## Salomé Serna Restrepo
+**¿Qué hiciste la semana pasada?:**    
 **¿Qué harás esta semana?:**    
 **¿Hubo algún obstáculo en el camino?:**    
 
-## Santiago Sabogal Lozano
+## Darieth Farid Sánchez Velásquez    
+**¿Qué hiciste la semana pasada?:** Separé algunas responsabilidades de funciones en otras más pequeñas.    
+**¿Qué harás esta semana?:** Tras algunos intentos utilizando el modelo proporcionado con groq, se observa algunos fallos en la respuesta del modelo, por lo que mejoraré los prompts que se hace a la IA para una optima respuesta y dejarla lista para la última presentación.    
+**¿Hubo algún obstáculo en el camino?:** No.    
+
+## Santiago Sabogal Lozano    
+**¿Qué hiciste la semana pasada?:**    
 **¿Qué harás esta semana?:**    
-**¿Hubo algún obstáculo en el camino?:**    
+**¿Hubo algún obstáculo en el camino?:**   
