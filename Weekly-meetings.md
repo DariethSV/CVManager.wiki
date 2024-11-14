@@ -131,9 +131,9 @@ estaba desarrollando tenía algunos inconvenientes conectando con la base de dat
 # Weekly 7: 02-10-2024    
 
 ## Salomé Serna Restrepo
-**¿Qué hiciste la semana pasada?:**    
-**¿Qué harás esta semana?:**    
-**¿Hubo algún obstáculo en el camino?:**    
+**¿Qué hiciste la semana pasada?:**   La semana pasada termine la entrega 2 y empecé a revisar los requisitos que siguen para desarrollar.
+**¿Qué harás esta semana?:**    Esta semana empezaré a analizar que requisitos me toca desarrollar este sprint para empezar a realizarlos.
+**¿Hubo algún obstáculo en el camino?:**    No.
 
 ## Darieth Farid Sánchez Velásquez
 **¿Qué hiciste la semana pasada?:** Se empezó a enfocar en los templates de Django en los que interactuará el usuario
@@ -148,9 +148,9 @@ estaba desarrollando tenía algunos inconvenientes conectando con la base de dat
 # Weekly 8: 09-10-2024    
 
 ## Salomé Serna Restrepo
-**¿Qué hiciste la semana pasada?:**    
-**¿Qué harás esta semana?:**    
-**¿Hubo algún obstáculo en el camino?:**    
+**¿Qué hiciste la semana pasada?:**    La semana pasada empecé mejorando el aspecto (Frontend) de la página y liste los requisito a desarrollar este sprint.
+**¿Qué harás esta semana?:**    Terminaré lo que estoy haciendo el en frontend para poder empezar a desarrollar los demás requisitos.
+**¿Hubo algún obstáculo en el camino?:**    No.
 
 ## Darieth Farid Sánchez Velásquez    
 **¿Qué hiciste la semana pasada?:** Implementar el autocompletado de formulario con la información de la hoja de vida subida 
@@ -165,9 +165,9 @@ estaba desarrollando tenía algunos inconvenientes conectando con la base de dat
 # Weekly 9: 16-10-2024    
 
 ## Salomé Serna Restrepo
-**¿Qué hiciste la semana pasada?:**    
-**¿Qué harás esta semana?:**    
-**¿Hubo algún obstáculo en el camino?:**    
+**¿Qué hiciste la semana pasada?:**    La semana pasada termine todos los aspectos de frontend que estaba mejorando.
+**¿Qué harás esta semana?:**    Esta semana empezaré a realizar la visaulización de las hojas de vida creadas, que deje verlas en formato pdf y que las hojas de vida que se han creado desde el formulario se puedan editar.
+**¿Hubo algún obstáculo en el camino?:**    No.
 
 ## Darieth Farid Sánchez Velásquez    
 **¿Qué hiciste la semana pasada?:** Completar las correcciones de algunos errores    
@@ -182,9 +182,9 @@ estaba desarrollando tenía algunos inconvenientes conectando con la base de dat
 # Weekly 10: 23-10-2024    
 
 ## Salomé Serna Restrepo
-**¿Qué hiciste la semana pasada?:**    
-**¿Qué harás esta semana?:**    
-**¿Hubo algún obstáculo en el camino?:**    
+**¿Qué hiciste la semana pasada?:**    La semana pasada termine de realizar mi requisito que era poder visualizar y editar las hojas de vida que se crean.
+**¿Qué harás esta semana?:**   Esta semana tengo que hacer el merge de mi rama, mi código con el de mis compañeros.
+**¿Hubo algún obstáculo en el camino?:**    No.
 
 ## Darieth Farid Sánchez Velásquez    
 **¿Qué hiciste la semana pasada?:** Ayudé a mis compañeros con algunas dudas acerca de los requisitos a implementar y como se podían implementar    
@@ -199,9 +199,9 @@ estaba desarrollando tenía algunos inconvenientes conectando con la base de dat
 # Weekly 11: 30-10-2024    
 
 ## Salomé Serna Restrepo
-**¿Qué hiciste la semana pasada?:**    
-**¿Qué harás esta semana?:**    
-**¿Hubo algún obstáculo en el camino?:**    
+**¿Qué hiciste la semana pasada?:**    La semana pasada hice el merge entre mi rama y la de mis compañeros y solucionando los conflictos que se generaron
+**¿Qué harás esta semana?:** Esta semana me enfocaré en terminar los detalles más importantes y necesarios para la última entrega
+**¿Hubo algún obstáculo en el camino?:** No.    
 
 ## Darieth Farid Sánchez Velásquez    
 **¿Qué hiciste la semana pasada?:** Separé algunas responsabilidades de funciones en otras más pequeñas.    
