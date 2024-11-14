@@ -145,10 +145,12 @@ estaba desarrollando tenía algunos inconvenientes conectando con la base de dat
 Trabajé en la funcionalidad de autocompletado de formularios para páginas externas. Implementé un sistema que detecta los campos en los formularios y asocia los datos de la hoja de vida almacenada en nuestra base de datos.
 Inicié la integración con el modelo gemma2-9b-it para mejorar el mapeo de etiquetas de formulario con los datos de la hoja de vida.
 Agregué notificaciones para alertar al usuario cuando faltan campos críticos en el formulario o si su hoja de vida está incompleta.
+
 **¿Qué harás esta semana?:**
 Finalizar la implementación de la funcionalidad de selección de hoja de vida en la vista de usuario, permitiendo elegir entre hojas de vida guardadas o subidas.
 Profundizar en el funcionamiento del view select_resume para asegurar que todas las hojas de vida del usuario se envíen correctamente a la página y se muestren en el frontend.
 Realizar pruebas del autocompletado con diferentes plataformas de empleo.
+
 **¿Hubo algún obstáculo en el camino?:**
 Sí, encontramos problemas con el modelo de embedding para el autocompletado, ya que generaba ambigüedades en los nombres de los inputs. Esto nos llevó a cambiar al modelo de Groq.  
 
@@ -169,10 +171,12 @@ Sí, encontramos problemas con el modelo de embedding para el autocompletado, ya
 Terminé la funcionalidad de selección de hoja de vida, permitiendo que los usuarios elijan entre diferentes versiones de CV almacenadas.
 Implementé mejoras en la vista de administrador para mostrar registros de las páginas donde los usuarios han utilizado el autocompletado.
 Realicé una presentación de la extensión mostrando su funcionamiento, especialmente la parte de autocompletado y la selección de hojas de vida.
+
 **¿Qué harás esta semana?:**
 Añadir la funcionalidad para cargar hojas de vida en formato PDF y realizar el parseo de su contenido.
 Asegurar que las hojas de vida subidas en PDF puedan utilizarse para el autocompletado.
 Optimizar el tiempo de respuesta del sistema al autocompletar formularios para mejorar la experiencia del usuario.
+
 **¿Hubo algún obstáculo en el camino?:**
 Sí, hubo problemas con el parseo de PDF en algunos casos donde el formato no era consistente, lo que afectó la extracción precisa de datos. 
 
@@ -193,10 +197,12 @@ Sí, hubo problemas con el parseo de PDF en algunos casos donde el formato no er
 Agregué la funcionalidad para cargar hojas de vida en formato PDF y asociar la información extraída a los inputs del formulario.
 Realicé ajustes en el sistema de notificaciones para alertar al usuario sobre campos no llenados en el formulario.
 Empecé a implementar un registro de actividad para rastrear en qué páginas el usuario ha usado el autocompletado.
+
 **¿Qué harás esta semana?:**
 Completar la funcionalidad del registro de actividad para que cada vez que el usuario use el autocompletado en una página externa, se almacene en la base de datos.
 Mejorar la visualización de hojas de vida en la interfaz de usuario.
 Iniciar pruebas de integración para asegurar que las nuevas funcionalidades trabajen bien en conjunto.
+
 **¿Hubo algún obstáculo en el camino?:**
 Tuvimos un problema al intentar acceder a ciertas páginas externas, lo cual afectaba el funcionamiento del autocompletado en algunos sitios de empleo.  
 
@@ -217,10 +223,12 @@ Tuvimos un problema al intentar acceder a ciertas páginas externas, lo cual afe
 Completé la funcionalidad del registro de actividad, ahora el sistema guarda correctamente en qué páginas se ha utilizado el autocompletado.
 Optimicé la visualización de las hojas de vida y corregí problemas de usabilidad en la interfaz de selección.
 Realicé pruebas de integración y ajustes en el modelo Resume_Uploaded para mejorar el manejo de archivos PDF y datos extraídos.
+
 **¿Qué harás esta semana?:**
 Implementar mejoras en el rendimiento del autocompletado, enfocándome en optimizar los tiempos de carga.
 Preparar una retrospectiva del sprint para evaluar los logros y desafíos enfrentados hasta el momento.
 Revisar el feedback del equipo y los usuarios para identificar posibles mejoras en la experiencia de usuario.
+
 **¿Hubo algún obstáculo en el camino?:**
 Enfrentamos desafíos para mejorar el tiempo de respuesta en el autocompletado, especialmente en formularios grandes. Esto nos ha llevado a explorar opciones de optimización adicionales. 
 
@@ -241,9 +249,11 @@ Enfrentamos desafíos para mejorar el tiempo de respuesta en el autocompletado, 
 Optimicé el rendimiento del autocompletado, logrando reducir los tiempos de respuesta en formularios grandes.
 Realicé la retrospectiva del sprint y documenté las áreas de mejora, enfocándome en la usabilidad y el rendimiento.
 Empecé a trabajar en la implementación de nuevas alertas para informar al usuario si ciertos campos críticos están incompletos.
+
 **¿Qué harás esta semana?:**
 Continuar con la implementación de alertas avanzadas que detecten campos críticos faltantes en el formulario.
 Revisar y ajustar la integración con la vista de administrador para que sea fácil ver el historial de uso de autocompletado.
 Documentar los cambios realizados en la arquitectura y actualizar el backlog en GitHub para reflejar el estado actual del proyecto.
+
 **¿Hubo algún obstáculo en el camino?:**
 No hubo grandes obstáculos esta semana, pero algunos detalles de la implementación de las alertas tomaron más tiempo del esperado debido a la complejidad en ciertos formularios externos 
